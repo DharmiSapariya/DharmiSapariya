@@ -87,10 +87,15 @@ I ran the React app against its FastAPI backend and a local PostgreSQL database.
 
 [Contribution calendar](https://github.com/DharmiSapariya#js-contribution-activity)
 
-## Git-koi
+## GitHub constellation
 
-<p align="center">
-  <img src="./koi/koi.gif" width="256" alt="Animated gold koi drawn from Dharmi Sapariya’s GitHub activity" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./constellation/still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./constellation/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./constellation/light.svg">
+  <img src="./constellation/still.svg" width="100%" alt="Dharmi Sapariya’s public repositories as stars grouped by programming language">
+</picture>
 
-[git-koi](https://github.com/yalongwastaken/git-koi) by [@yalongwastaken](https://github.com/yalongwastaken) renders public GitHub activity as a pixel-art koi. Languages influence the palette, contributions influence growth, and streaks and recent activity affect details and motion. [Koi refresh history](https://github.com/DharmiSapariya/DharmiSapariya/actions/workflows/koi.yml)
+My public GitHub activity drawn with git-constellation. Repositories become stars, languages form constellations, and dated public commits shape the Milky Way.
+
+[Constellation refresh history](https://github.com/DharmiSapariya/DharmiSapariya/actions/workflows/constellation.yml)
