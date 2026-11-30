@@ -1,0 +1,37 @@
+name: Generate GitHub Constellation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Generate constellation
+        uses: DharmiSapariya/git-constellation@main
+        with:
+          account: DharmiSapariya
+          token: ${{ secrets.GITHUB_TOKEN }}
+          output: constellation
+
+      - name: Save generated images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add constellation/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub constellation"
+            git push
+          fi
