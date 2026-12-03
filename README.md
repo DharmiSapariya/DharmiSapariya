@@ -1,31 +1,154 @@
-<p>
-<a name="portfolio-intro"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/intro-mobile.webp"><img src="./assets/portfolio/intro.webp" width="100%" alt="Dharmi Sapariya I’m a B.Tech Computer Science and Engineering student at VIT-AP University, specializing in AI and Machine Learning. I like working across the stack, from the interface and API to the data behind them. Outside software, I’m interested in finance, especially markets, quantitative research, and risk."></picture><br>
-<a name="portfolio-safebite"></a><a href="https://github.com/DharmiSapariya/SafeBite"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/portfolio/safebite-mobile.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio/safebite.webp"><source media="(max-width: 700px)" srcset="./assets/portfolio/safebite-motion-mobile.webp"><img src="./assets/portfolio/safebite-motion.webp" width="100%" alt="Food labels Safe Bite Start with the ingredients panel. SafeBite reads the text, checks it against dietary preferences and suggests a swap for the same craving. 01 / Choose the scanner 02 / Photograph the ingredients Appy’s scanning tip Photograph the ingredient list, then check the extracted words before interpreting a match."></picture></a><br>
-<a name="portfolio-resourcerx"></a><a href="https://github.com/DharmiSapariya/ResourceRX"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/resourcerx-mobile.webp"><img src="./assets/portfolio/resourcerx.webp" width="100%" alt="Equipment sharing Resource RX A clinic needs an MRI scanner for a day. It can filter devices by modality, compare rates, and request a booking. Owners, technicians and logistics partners each see their part of the rental. 01 / Book or list equipment 02 / Compare devices and rates"></picture></a><br>
-<a name="portfolio-kavach"></a><a href="https://github.com/DharmiSapariya/Kavach"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/kavach-mobile.webp"><img src="./assets/portfolio/kavach.webp" width="100%" alt="Media review Ka vach Upload a suspected deepfake image or video. Kavach combines model, visual and metadata signals to guide a review. Kavach / Local upload screen After the review, a user can prepare a draft complaint and a takedown request for the platform hosting the media."></picture></a><br>
-<a name="portfolio-walletwise"></a><a href="https://github.com/DharmiSapariya/WalletWise"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/walletwise-mobile.webp"><img src="./assets/portfolio/walletwise.webp" width="100%" alt="Personal finance Wallet Wise Follow a transaction through the monthly budget. Balances, spending categories and savings goals share one dashboard. WalletWise / Local account with synthetic starter transactions A new account starts with sample transactions and goals. The React dashboard reads subsequent changes through an Express API backed by PostgreSQL."></picture></a><br>
-<a name="portfolio-nextskill"></a><a href="https://github.com/DharmiSapariya/NextSkill"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/nextskill-mobile.webp"><img src="./assets/portfolio/nextskill.webp" width="100%" alt="Career intelligence Next Skill Choose a target role and enter your current skills. NextSkill uses job postings to identify gaps, rank the missing skills and show which listings support each recommendation. 01 / Rank the missing skills 02 / Inspect a posting Collect Adzuna and RemoteOK supply postings. A skill taxonomy and NLP extraction turn descriptions into searchable records. Explore Filter by role, location or seniority. The app also includes résumé analysis, job matching, salary estimates, and role and skill graphs. Implement React, FastAPI, PostgreSQL, Redis and Python. A Streamlit dashboard supports data exploration. Local screenshots use seeded postings. Employers, listings and demand percentages are illustrative."></picture></a><br>
-<a name="portfolio-mandate-margin"></a><a href="https://github.com/DharmiSapariya/Mandate-Margin"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/mandate-margin-mobile.webp"><img src="./assets/portfolio/mandate-margin.webp" width="100%" alt="Research / delegated payments Mandate Margin The signature is valid. The amount is within budget. What if the agent pays the wrong account? This prototype checks the payee, amount, expiry and other terms of a signed mandate before an authorized request reaches its risk model. All funds, identities and training examples are synthetic. ₹1,500 → account B The owner authorized account A up to ₹2,000. Account B fails the payee check. ₹1,500 → account A If the other terms hold, the request passes the authority check. The risk model can still ask for review, and the release step verifies the grant again."></picture></a><br>
-<a name="portfolio-matching"></a><a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/matching-mobile.webp"><img src="./assets/portfolio/matching.webp" width="100%" alt="Research / entity resolution Amazon ML Challenge 92.35 % Blocking recall One clean business directory, two noisy ones. I normalized records, generated candidate pairs and examined missed links. The team used LightGBM to score the shortlist. 159,970 known links shortlisted 13,243 known links missed On the validated sample of 49,996 entities, 159,970 of 173,213 known links reached the matcher. A missed pair could never be recovered by scoring. These misses point to address and spelling variations to handle next."></picture></a><br>
-<a name="portfolio-quant"></a><a href="https://github.com/DharmiSapariya/jpmc_quant_research_certification"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/quant-mobile.webp"><img src="./assets/portfolio/quant.webp" width="100%" alt="Research / finance Quantitative Research Lab Four exercises became research modules: natural gas forecasting, storage contract valuation, credit risk modelling and FICO score bucketing. Holt–Winters forecast / Compare the prediction and observation over successive windows. The lab keeps baselines, sensitivity analyses and an experiment registry alongside the models. In the FICO module, bucket default rates are compared on training and held-out data."></picture></a><br>
-<a name="portfolio-agents"></a><a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/agents-mobile.webp"><img src="./assets/portfolio/agents.webp" width="100%" alt="Research / retrieval MongoDB AI Agent Platform Read an answer, inspect the cited source, then replay the saved tool calls. A separate Mentor explains the recorded execution. Agent Playground / Scripted local run. Live retrieval evaluation is pending."></picture></a><br>
-<a name="portfolio-neuravapor"></a><a href="https://github.com/DharmiSapariya/NeuraVapor"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/neuravapor-mobile.webp"><img src="./assets/portfolio/neuravapor.webp" width="100%" alt="Hardware / membrane distillation Neura Vapor Follow a drop around the capstone rig. A resistor bank stands in for data center waste heat. A hydrophobic membrane holds back liquid water and lets vapor cross to a cooler surface, where it condenses into the collector. The remaining liquid recirculates through the reservoir and heated block. A browser-based 3D twin represents temperature, flow and noise. The control design uses acoustic feedback to adjust actuator power."></picture></a><br>
-<a name="portfolio-other-projects"></a><a href="https://github.com/DharmiSapariya/DharmiSapariya?tab=repositories"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/other-projects-mobile.webp"><img src="./assets/portfolio/other-projects.webp" width="100%" alt="Software and coursework Other projects GroundGate Checks an agent’s assumptions against source records and checks again before database writes. Synthetic scenarios can be replayed. ResourceRX Equipment owners, hospitals, clinics and service partners share a leasing workflow. Legal Guard Backend modules for legal-service scheduling, meeting transcripts, grievances and public-interest litigation groups. Border Eye Arduino coursework prototype combining proximity, metal and environmental sensors, local readings and Bluetooth alerts."></picture></a><br>
-<a name="portfolio-credentials"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/credentials-mobile.webp"><img src="./assets/portfolio/credentials.webp" width="100%" alt="Learning record Credentials and coursework Feb 2026 Kaggle Intro to Machine Learning. Model validation, decision trees and random forests. Jul 2026 Oracle Cloud Infrastructure 2025 Certified Generative AI Professional. Language models, embeddings and retrieval on OCI. Valid through July 2028. Jul 2026 JPMorgan Chase &amp; Co. Quantitative Research Job Simulation. Commodity pricing, credit risk and FICO bucketing through Forage. Nov 2026 AWS Certified Solutions Architect – Associate. Secure, resilient and cost-aware cloud architecture. Valid through November 2029. Nov 2026 Building AI Agents with MongoDB. Agent workflows, retrieval and execution traces. Practice SQL problem solutions on LeetCode."></picture><br>
-<a name="portfolio-toolkit"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/toolkit-mobile.webp"><img src="./assets/portfolio/toolkit.webp" width="100%" alt="Engineering toolkit Tools and technologies Interfaces React, Tailwind CSS, Vite, Figma, Streamlit, Three.js Languages Python, JavaScript, TypeScript, Java, C++, HTML, CSS, SQL APIs and storage FastAPI, Flask, Node.js, Express, PostgreSQL, MongoDB, MongoDB Atlas, Redis Machine learning PyTorch, OpenCV, scikit-learn, pandas, NumPy, LightGBM, spaCy, RapidFuzz, LangChain, LangGraph, Transformers, MediaPipe Cloud and hardware AWS, Oracle Cloud Infrastructure, Docker, Git, GitHub, GitHub Actions, Raspberry Pi, Arduino Editors VS Code, PyCharm, IntelliJ IDEA"></picture><br>
-<a name="portfolio-activity"></a><a href="https://github.com/DharmiSapariya/git-constellation"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/activity-mobile.webp"><img src="./assets/portfolio/activity.webp" width="100%" alt="Activity / git-constellation My GitHub sky I wrote a Rust CLI that draws my public repositories as stars. Languages group the stars into constellations, and dated commits trace the Milky Way. The contribution calendar records activity by day."></picture></a>
-</p>
+<p><a name="portfolio-intro"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/intro-mobile.webp"><img src="./assets/portfolio/intro.webp" width="100%" alt="Introduction Dharmi Sapariya. I’m a B.Tech Computer Science and Engineering student at VIT-AP University, specializing in AI and Machine Learning. I like working across the stack, from the interface and API to the data behind them. Outside software, I’m interested in finance, especially markets, quantitative research, and risk."></picture></p>
 
-[Back to introduction](#portfolio-intro) · [Download the complete PDF](./Dharmi-Sapariya-Portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/)
+[Current work](#portfolio-nextskill) · [Selected interfaces](#portfolio-safebite) · [Research](#portfolio-research) · [Toolkit](#portfolio-toolkit) · [LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/)
+
+<p><a name="portfolio-nextskill"></a><a href="https://github.com/DharmiSapariya/NextSkill"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/nextskill-mobile.webp"><img src="./assets/portfolio/nextskill.webp" width="100%" alt="Current work / Career intelligence NextSkill. Which skill should I learn next? NextSkill compares your experience with a target role and shows the postings behind each recommendation. Choose a role → Find skill gaps → Read the postings React, FastAPI and PostgreSQL power the local demo. Its job listings and percentages are illustrative."></picture></a></p>
 
 <details>
-<summary>See the live contribution calendar and constellation</summary>
+<summary>Trace a recommendation to a job posting</summary>
 
-![Contribution calendar](./assets/contributions.svg)
+Choose a target role and enter the skills you already have. Open one missing skill to see example postings, then filter the jobs browser by role, location or seniority. The local demo uses seeded postings.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./constellation/still.svg"><source media="(prefers-color-scheme: dark)" srcset="./constellation/dark.svg"><img src="./constellation/light.svg" width="100%" alt="My public repositories as a constellation"></picture>
+<img src="https://raw.githubusercontent.com/DharmiSapariya/DharmiSapariya/main/assets/nextskill-report-results.webp" width="320" alt="NextSkill skill-gap report">
+
+[Open the repository](https://github.com/DharmiSapariya/NextSkill)
 
 </details>
+
+<p><a name="portfolio-safebite"></a><a href="https://github.com/DharmiSapariya/SafeBite"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="./assets/portfolio/safebite-mobile.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio/safebite.webp"><source media="(max-width: 700px)" srcset="./assets/portfolio/safebite-motion-mobile.webp"><img src="./assets/portfolio/safebite-motion.webp" width="100%" alt="Selected interfaces / Food labels SafeBite. Photograph the ingredients panel. Review the extracted words, check dietary preferences, then explore a swap for the same craving. Appy points out which part of the packet to scan."></picture></a></p>
+
+<details>
+<summary>Which part of the packet should I photograph?</summary>
+
+<img src="./assets/safe-scan.webp" width="320" alt="SafeBite scanner highlights the ingredient panel">
+
+Photograph the ingredient list, review the extracted words, then compare them with the dietary profile.
+
+</details>
+
+<details>
+<summary>How does a swap work?</summary>
+
+When an ingredient conflicts with a preference, SafeBite suggests a product for the same craving. Check the suggested product’s own label.
+
+[Open the repository](https://github.com/DharmiSapariya/SafeBite)
+
+</details>
+
+<p><a name="portfolio-resourcerx"></a><a href="https://github.com/DharmiSapariya/ResourceRX"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/resourcerx-mobile.webp"><img src="./assets/portfolio/resourcerx.webp" width="100%" alt="Selected interfaces / Equipment sharing ResourceRX. A clinic needs an MRI scanner for a day. It can filter available equipment, compare rental rates and request a booking. Owners, technicians and logistics partners each see their part of the rental."></picture></a></p>
+
+<details>
+<summary>I’m a clinic · Find a device</summary>
+
+Open the catalogue, choose a modality, compare rental rates, and request a booking.
+
+<img src="./assets/resource-clinic.webp" width="320" alt="Clinic catalogue with equipment filters">
+
+</details>
+
+<details>
+<summary>I’m an owner · List a device</summary>
+
+Choose **List Equipment** from the landing page. The owner portal handles listing and dispatch, while logistics and technician portals track delivery and service.
+
+<img src="./assets/resourcerx.webp" width="320" alt="ResourceRX entry points for clinics and owners">
+
+[Open the repository](https://github.com/DharmiSapariya/ResourceRX)
+
+</details>
+
+<p><a name="portfolio-builds"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/builds-mobile.webp"><img src="./assets/portfolio/builds.webp" width="100%" alt="Project notebook More builds. Kavach Upload suspected deepfake media for review, inspect detection signals, and prepare a complaint or takedown request. WalletWise Follow spending, budgets and savings goals from individual transactions to a monthly dashboard. NextSkill Job postings become searchable skills. Open a recommendation and inspect an example listing."></picture></p>
+
+<details>
+<summary>Kavach · Inspect a suspected deepfake</summary>
+
+<img src="./assets/kavach.webp" width="320" alt="Kavach scan screen">
+
+Model, visual and metadata signals support review. A user can prepare a draft complaint and platform takedown text.
+
+[Open the repository](https://github.com/DharmiSapariya/Kavach)
+
+</details>
+
+<details>
+<summary>WalletWise · Follow a month of spending</summary>
+
+<img src="./assets/walletwise.webp" width="320" alt="WalletWise synthetic demo dashboard">
+
+A new demo account starts with synthetic transactions and goals. The React dashboard reads updates through Express and PostgreSQL.
+
+[Open the repository](https://github.com/DharmiSapariya/WalletWise)
+
+</details>
+
+<p><a name="portfolio-research"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/research-mobile.webp"><img src="./assets/portfolio/research.webp" width="100%" alt="Experiments and prototypes Research notes. Mandate Margin Before an agent pays, check the signed mandate for the right payee, budget and expiry. All demo funds and identities are synthetic. Amazon ML Challenge Candidate generation retained 159,970 of 173,213 known links: 92.35% blocking recall. The team scored the shortlist with LightGBM. Quantitative Research Lab Four modules cover gas-price forecasts, storage-contract valuation, credit risk and FICO score buckets. MongoDB AI Agent Platform Inspect the citation behind an answer, then replay the recorded tool calls. The workspace example uses a scripted run. NeuraVapor A membrane separates vapor from liquid in a heated water loop. A browser-based 3D twin shows temperature, flow and noise."></picture></p>
+
+<details>
+<summary>Payment check · ₹1,500 to the wrong electricity account</summary>
+
+**Blocked.** The mandate authorizes account A, up to ₹2,000. A valid signature and a small enough amount still leave the wrong payee.
+
+</details>
+
+<details>
+<summary>Payment check · ₹1,500 to the authorized account</summary>
+
+The authority check passes if the other terms hold. The risk model can still request review, and the release step checks the grant again.
+
+[Open the repository](https://github.com/DharmiSapariya/Mandate-Margin)
+
+</details>
+
+<details>
+<summary>Matching experiment · What happened to the missing links?</summary>
+
+The shortlist missed **13,243** known links. Those pairs never reached the scorer. I normalized records, generated candidates and reviewed the misses on a validated sample of 49,996 entities.
+
+[Open the repository](https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026)
+
+</details>
+
+<details>
+<summary>Open the forecast, agent trace or water loop</summary>
+
+[Natural-gas forecast and baselines](https://github.com/DharmiSapariya/jpmc_quant_research_certification) · [Scripted MongoDB execution trace](https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification) · [NeuraVapor diagram and 3D twin](https://github.com/DharmiSapariya/NeuraVapor)
+
+</details>
+
+<p><a name="portfolio-directory"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/directory-mobile.webp"><img src="./assets/portfolio/directory.webp" width="100%" alt="Further work Project directory. GroundGate Checks source records before an agent acts and verifies assumptions again before a database write. Legal Guard Meeting transcripts, scheduling and grievance intake for legal services. Border Eye Arduino coursework combining proximity, metal and environmental sensors with local readings and Bluetooth alerts."></picture></p>
+
+<p><a name="portfolio-credentials"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/credentials-mobile.webp"><img src="./assets/portfolio/credentials.webp" width="100%" alt="Learning record Credentials. Feb 2026 Kaggle Intro to Machine Learning. Model validation, decision trees and random forests. Jul 2026 Oracle Cloud Infrastructure 2025 Certified Generative AI Professional. Language models, embeddings and retrieval on OCI. Valid through July 2028. Jul 2026 JPMorgan Chase &amp; Co. Quantitative Research Job Simulation. Commodity pricing, credit risk and FICO bucketing through Forage. Nov 2026 AWS Certified Solutions Architect – Associate. Secure, resilient and cost-aware cloud architecture. Valid through November 2029. Nov 2026 Building AI Agents with MongoDB. Agent workflows, retrieval and execution traces. Practice SQL problem solutions on LeetCode."></picture></p>
+
+<details>
+<summary>Verify credentials and explore the coursework</summary>
+
+[AWS certificate and notes](https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification) · [Oracle labs](https://github.com/DharmiSapariya/Oracle-Cloud-Infrastructure-Generative-AI-Professional-Certification) · [MongoDB skill badge](https://www.credly.com/badges/9b5d068b-0566-479f-812b-93b06d01041b) · [Quant research simulation](https://github.com/DharmiSapariya/jpmc_quant_research_certification) · [Kaggle notebooks](https://github.com/DharmiSapariya/Kaggle-Intro-to-Machine-Learning) · [SQL practice](https://github.com/DharmiSapariya/SQL-LeetCode)
+
+</details>
+
+<p><a name="portfolio-toolkit"></a><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/toolkit-mobile.webp"><img src="./assets/portfolio/toolkit.webp" width="100%" alt="Toolkit Tools and technologies. Interfaces React, Tailwind CSS, Vite, Figma, Streamlit, Three.js Languages Python, JavaScript, TypeScript, Java, C++, HTML, CSS, SQL APIs and storage FastAPI, Flask, Node.js, Express, PostgreSQL, MongoDB, MongoDB Atlas, Redis Machine learning PyTorch, OpenCV, scikit-learn, pandas, NumPy, LightGBM, spaCy, RapidFuzz, LangChain, LangGraph, Transformers, MediaPipe Cloud and hardware AWS, Oracle Cloud Infrastructure, Docker, Git, GitHub, GitHub Actions, Raspberry Pi, Arduino Editors VS Code, PyCharm, IntelliJ IDEA"></picture></p>
+
+<p><a name="portfolio-activity"></a><a href="https://github.com/DharmiSapariya/git-constellation"><picture><source media="(max-width: 700px)" srcset="./assets/portfolio/activity-mobile.webp"><img src="./assets/portfolio/activity.webp" width="100%" alt="Open source / git-constellation GitHub activity. My Rust CLI turns public repositories into stars. Languages group them into constellations, and dated commits trace the Milky Way. Open the sky or calendar below to explore."></picture></a></p>
+
+<details>
+<summary>Read the sky by language</summary>
+
+Each star is a repository. Its colour comes from its main language. Repositories cluster into constellations; dated public commits form the Milky Way.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./constellation/still.svg"><source media="(prefers-color-scheme: dark)" srcset="./constellation/dark.svg"><img src="./constellation/light.svg" width="100%" alt="My repository constellation"></picture>
+
+</details>
+
+<details>
+<summary>Read the calendar by date</summary>
+
+![GitHub contributions by day](./assets/contributions.svg)
+
+[Explore my activity](https://github.com/DharmiSapariya#js-contribution-activity)
+
+</details>
+
+[Back to introduction](#portfolio-intro) · [Download the portfolio PDF](./Dharmi-Sapariya-Portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/)
 
 <details>
 <summary>Read or copy the full text and open credential evidence</summary>
@@ -34,7 +157,7 @@
 
 I’m a B.Tech Computer Science and Engineering student at VIT-AP University, specializing in AI and Machine Learning. I like working across the stack, from the interface and API to the data behind them. Outside software, I’m interested in finance, especially markets, quantitative research, and risk.
 
-[LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [SafeBite](#portfolio-safebite) · [ResourceRX](#portfolio-resourcerx) · [Projects](#portfolio-other-projects) · [Credentials](#portfolio-credentials)
+[LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [SafeBite](#portfolio-safebite) · [ResourceRX](#portfolio-resourcerx) · [Projects](#portfolio-directory) · [Credentials](#portfolio-credentials)
 
 #### SafeBite
 
@@ -325,3 +448,4 @@ My public GitHub activity drawn with git-constellation. Repositories become star
 [LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [Browse the repositories](https://github.com/DharmiSapariya/DharmiSapariya?tab=repositories)
 
 </details>
+
