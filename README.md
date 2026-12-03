@@ -2,9 +2,51 @@
 
 I’m a B.Tech Computer Science and Engineering student at VIT-AP University, specializing in AI and Machine Learning. I like working across the stack, from the interface and API to the data behind them. Outside software, I’m interested in finance, especially markets, quantitative research, and risk.
 
-[LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [Kavach](#kavach) · [WalletWise](#walletwise) · [NextSkill](#nextskill) · [Projects](#projects) · [Credentials](#credentials)
+[LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [SafeBite](#safebite) · [ResourceRX](#resourcerx) · [Projects](#projects) · [Credentials](#credentials)
 
-## Kavach
+## SafeBite
+
+**What’s inside this snack?** Start with a photo of the ingredient list. SafeBite reads the label, checks it against dietary preferences, and suggests an alternative for the same craving.
+
+[![SafeBite home screen with its illustrated ingredient panel and Appy mascot](./assets/safebite.webp)](https://github.com/DharmiSapariya/SafeBite)
+
+<details>
+<summary><strong>Follow Appy to the label scanner</strong></summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/appy-reading.png">
+  <img src="./assets/appy-reading.gif" width="68" height="68" alt="Appy reading">
+</picture>
+
+The scan screen shows which part of the packet to photograph. Look for the ingredients panel, then review the extracted text before interpreting a match.
+
+![SafeBite scan screen highlighting the ingredients panel on a packet](./assets/safe-scan.webp)
+
+[Explore the scanner and matching logic](https://github.com/DharmiSapariya/SafeBite)
+
+</details>
+
+## ResourceRX
+
+**A clinic needs an MRI scanner for a day.** ResourceRX lets it browse equipment, compare rates, and request a booking. Owners, technicians, and logistics partners have their own views of the same rental.
+
+[![ResourceRX clinic catalogue showing modality filters, device specifications, price, and booking action](./assets/resource-clinic.webp)](https://github.com/DharmiSapariya/ResourceRX)
+
+<details>
+<summary><strong>See where clinics and equipment owners enter</strong></summary>
+
+![ResourceRX landing page with separate actions to book or list equipment](./assets/resourcerx.webp)
+
+**Book equipment** starts the clinic’s search. **List equipment** starts the owner’s path to making a device available.
+
+[Explore the four portals](https://github.com/DharmiSapariya/ResourceRX)
+
+</details>
+
+## More builds
+
+<details>
+<summary><strong>Kavach · Inspect suspicious media</strong></summary>
 
 Upload a suspected deepfake image or video to start a review. Kavach combines detection signals and brings the findings and reporting tools into one place.
 
@@ -19,7 +61,10 @@ Kavach checks the media using model, visual and metadata signals. The result is 
 
 </details>
 
-## WalletWise
+</details>
+
+<details>
+<summary><strong>WalletWise · Follow a month of spending</strong></summary>
 
 Follow the money from a transaction to a monthly budget. The dashboard brings balances, spending categories and savings goals into one view.
 
@@ -36,7 +81,10 @@ WalletWise seeds a new account with sample transactions and goals. After that, i
 
 </details>
 
-## NextSkill
+</details>
+
+<details>
+<summary><strong>NextSkill · Find the postings behind a skill</strong></summary>
 
 NextSkill is a career intelligence platform in development. It uses job postings to help people see which skills employers ask for, identify gaps in their own experience, and decide what to learn next.
 
@@ -69,6 +117,8 @@ I ran the React app against its FastAPI backend and a local PostgreSQL database.
 **Jobs browser** · Explore the postings behind the analysis. Filter by role, location, or seniority, and open a listing to inspect its details.
 
 ![NextSkill jobs browser showing role, location, and seniority filters above example listings](https://raw.githubusercontent.com/DharmiSapariya/DharmiSapariya/main/assets/nextskill-jobs.webp)
+
+</details>
 
 </details>
 
@@ -303,7 +353,7 @@ Agent workflows, retrieval, and execution traces. Issued Nov 2026.
 
 ![One NextSkill request from the React interface through FastAPI and PostgreSQL to the skill-gap report](./assets/request-path.svg)
 
-[See the career tools that use this stack](#nextskill)
+[Explore the NextSkill repository](https://github.com/DharmiSapariya/NextSkill)
 
 <details>
 <summary><strong>Build an interface</strong></summary>
