@@ -1,13 +1,21 @@
 <img src="./assets/hero.svg" width="100%" alt="Dharmi Sapariya. I build software across the whole stack and read about markets for fun. Looking for internships." />
 
-[LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [Building now](#building-now) · [Things I’ve made](#things-ive-made) · [Credentials](#the-paperwork) · [Tools](#tools) · [Night sky](#my-repos-as-a-night-sky)
+[LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [Project map](#project-map) · [Building now](#building-now) · [Things I’ve made](#things-ive-made) · [Credentials](#the-paperwork) · [Tools](#tools) · [Night sky](#my-repos-as-a-night-sky)
 
 I’m a B.Tech student in computer science at VIT-AP University, specializing in AI and machine learning. I’m happiest when a project goes all the way through: the screen someone clicks, the API behind it, and the data underneath. Outside of code I read about finance, mostly markets, quantitative research and how risk gets measured.
 
-I’m applying for internships right now. If something below looks like your kind of problem, LinkedIn is the quickest way to reach me.
+I’m applying for internships right now. If something below looks like your kind of problem, [LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) is the quickest way to reach me.
 
-<a id="building-now"></a>
+<a name="project-map"></a>
+
+<p align="center"><img src="./assets/spiral.svg" width="100%" alt="A spiral of eleven projects drawn as periodic-table tiles, from NextSkill at the center outward: WalletWise, MongoDB AI, Amazon ML, GroundGate, Kavach, SafeBite, ResourceRX, NeuraVapor, Border Eye and Legal Guard." /></p>
+
+[NextSkill](#project-nextskill) · [WalletWise](#project-walletwise) · [MongoDB AI Agent Platform](#project-mongodb-ai-agent-platform) · [Amazon ML Challenge](#project-amazon-ml-challenge) · [GroundGate](#project-groundgate) · [Kavach](#project-kavach) · [SafeBite](#project-safebite) · [ResourceRX](#project-resourcerx) · [NeuraVapor](#project-neuravapor) · [Border Eye](#project-border-eye) · [Legal Guard](#project-legal-guard)
+
+<a name="building-now"></a>
 <img src="./assets/b-now.svg" width="100%" alt="Building now" />
+
+<a name="project-nextskill"></a>
 
 ### [NextSkill](https://github.com/DharmiSapariya/NextSkill)
 
@@ -15,7 +23,7 @@ A career intelligence platform, still in development. The idea is simple: job po
 
 **How it works.** An ingestion pipeline pulls postings from Adzuna and RemoteOK. A skill taxonomy and NLP extraction turn each description into structured skills. On top of that sit skill-gap reports, résumé analysis, job matching, salary estimates, and graphs of roles and skills. The stack is React, FastAPI, PostgreSQL and Redis, plus a Streamlit dashboard for poking at the data.
 
-[![NextSkill landing page running locally](./assets/nextskill-landing.webp)](https://github.com/DharmiSapariya/NextSkill)
+<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/ns-landing.svg" width="420" alt="NextSkill, landing page, local build" /></a></p>
 
 <sub>The landing page, captured from the React build running on my machine.</sub>
 
@@ -26,16 +34,18 @@ I ran the React app against its FastAPI backend and a local PostgreSQL database.
 
 **Skill-gap report.** Pick a target role, enter your current skills, run the report. In this example it compares Python against software engineering postings and ranks the missing skills by how often they appear, with example postings for each.
 
-![NextSkill skill-gap report with ranked skills, demand bars, and example postings](./assets/nextskill-report-results.webp)
+<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/ns-report.svg" width="420" alt="Skill-gap report, seeded demo data" /></a></p>
 
 **Jobs browser.** The postings behind the analysis. Filter by role, location or seniority and open a listing to see the details.
 
-![NextSkill jobs browser showing role, location, and seniority filters above example listings](./assets/nextskill-jobs.webp)
+<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/ns-jobs.svg" width="420" alt="Jobs browser, seeded demo data" /></a></p>
 
 </details>
 
-<a id="things-ive-made"></a>
+<a name="things-ive-made"></a>
 <img src="./assets/b-work.svg" width="100%" alt="Things I’ve made" />
+
+<a name="project-walletwise"></a>
 
 ### [WalletWise](https://github.com/DharmiSapariya/WalletWise)
 
@@ -43,7 +53,9 @@ A personal finance app that I’m still building: spending, budgets, savings goa
 
 **How it works.** A seven-page React app talks to an Express API backed by PostgreSQL. The coach is powered by Claude and answers using your own transactions rather than generic advice. The screenshot is the dashboard on a demo account.
 
-[![WalletWise dashboard with balance, spending breakdown, savings goals and recent transactions, on a demo account](./assets/shots/walletwise-dashboard.jpg)](https://github.com/DharmiSapariya/WalletWise)
+<p align="center"><a href="https://github.com/DharmiSapariya/WalletWise"><img src="./assets/walletwise.svg" width="420" alt="WalletWise, dashboard, demo account" /></a></p>
+
+<a name="project-mongodb-ai-agent-platform"></a>
 
 ### [MongoDB AI Agent Platform](https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification)
 
@@ -51,7 +63,9 @@ Ask a MongoDB question, see which sources the answer came from, then replay exac
 
 **How it works.** A question first goes through a FastAPI layer that checks the request budget and account. The primary agent then retrieves evidence and answers, and every step of the run is saved as an event. Execution Replay steps back through those events, and a separate Mentor agent explains a recorded trace. The screen below is Replay stepping through a saved run of six events. It runs on scripted fixtures, and live retrieval evaluation is still pending.
 
-[![Execution Replay page showing a recorded agent run as a six-step timeline](./assets/shots/mongodb-execution-replay.webp)](https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification)
+<p align="center"><a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification"><img src="./assets/mongodb.svg" width="420" alt="MongoDB AI Agents, execution replay, scripted fixtures" /></a></p>
+
+<a name="project-amazon-ml-challenge"></a>
 
 ### [Amazon ML Challenge](https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026)
 
@@ -59,25 +73,65 @@ Matching business records that describe the same place across noisy datasets. My
 
 **How it works.** Matching is split in two, because retrieval sets the ceiling on recall and the matcher decides precision. Records are normalized, blocked on eight key types, and ranked into their top 17 candidate pairs. Each pair gets 20 name, address and structure features, LightGBM scores the chance of a match, and a threshold of 0.8 decides. On the test set that scored 29,434,096 candidate pairs and found at least one match for 1,558,568 of 1,732,544 first-set entities, which is 90.0%.
 
-[![Two-stage entity resolution pipeline: normalize, blocking, top-K pairs, features, LightGBM, threshold](./assets/shots/amazon-pipeline.png)](https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026)
+<p align="center"><a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026"><img src="./assets/amazon-pipeline.svg" width="100%" alt="Matching records in two stages: normalize, blocking, top 17 candidate pairs, 20 features, LightGBM scoring, and a 0.8 threshold. Stage A finds candidates and sets the recall ceiling. Stage B decides and sets precision. 29,434,096 candidate pairs were scored and 90.0 percent of first-set entities found at least one match." /></a></p>
 
-### The smaller ones
+<a name="project-groundgate"></a>
 
-**[GroundGate](https://github.com/DharmiSapariya/GroundGate).** A hackathon prototype that checks an AI agent’s assumptions against source records before the agent acts. It checks once before the action and again at database write time, and it can replay synthetic scenarios to show what it caught.
+### [GroundGate](https://github.com/DharmiSapariya/GroundGate) · Private repository
 
-**[Kavach](https://github.com/DharmiSapariya/Kavach).** Free deepfake detection aimed at women in India, in active development. A four-signal pipeline gives an image or video a confidence score from 0 to 100, and the tool then helps with what comes next: a WhatsApp bot for quick verdicts, a draft FIR, and pre-written takedown reports for the platform.
+A hackathon prototype that checks an AI agent’s assumptions against source records before the agent acts. It checks once before the action and again at database write time, and it can replay synthetic scenarios to show what it caught.
 
-**[SafeBite](https://github.com/DharmiSapariya/SafeBite).** A deep-learning course project, in development. It reads a food label and answers safe, flagged or unclear, and says unclear whenever it can’t read the label well. If something is off-limits, it suggests swaps that match the texture, flavour and mouth-feel of what you wanted, and never an allergen you have.
+<p align="center"><img src="./assets/groundgate.svg" width="420" alt="GroundGate, how it works, a sketch" /></p>
 
-**[ResourceRX](https://github.com/DharmiSapariya/ResourceRX).** Hospitals have expensive equipment sitting idle while clinics can’t afford their own, so this is a sharing marketplace between them, built with Jasmine. It has four role-based portals, and the AI assistant runs locally through Ollama so patient data never leaves the machine.
+<a name="project-kavach"></a>
 
-**[NeuraVapor](https://github.com/DharmiSapariya/NeuraVapor).** A capstone prototype that treats data-center waste heat as a resource. Membrane distillation turns that heat into distilled water inside a sealed, recirculating loop. An acoustic sensor drives a noise-adaptive control loop, and the sensor data feeds a live 3D digital twin in the browser. The whole rig costs roughly INR 6,000 to 7,000.
+### [Kavach](https://github.com/DharmiSapariya/Kavach)
 
-**[Border Eye](https://github.com/DharmiSapariya/BorderEye).** A coursework prototype on an Arduino Uno. Dual ultrasonic, metal, gas and temperature sensors on a four-wheel chassis feed a small LCD, and alerts go out over Bluetooth.
+Free deepfake detection aimed at women in India, in active development. A four-signal pipeline gives an image or video a confidence score from 0 to 100, and the tool then helps with what comes next: a WhatsApp bot for quick verdicts, a draft FIR, and pre-written takedown reports for the platform.
 
-**[Legal Guard](https://github.com/DharmiSapariya/Legal_Guard-features).** Backend modules for scheduling and case intake in legal services: meetings, transcripts, grievance intake and public-interest litigation groups.
+<p align="center"><a href="https://github.com/DharmiSapariya/Kavach"><img src="./assets/kavach.svg" width="420" alt="Kavach, image scanner" /></a></p>
 
-<a id="the-paperwork"></a>
+<a name="project-safebite"></a>
+
+### [SafeBite](https://github.com/DharmiSapariya/SafeBite)
+
+A deep-learning course project, in development. It reads a food label and answers safe, flagged or unclear, and says unclear whenever it can’t read the label well. If something is off-limits, it suggests swaps that match the texture, flavour and mouth-feel of what you wanted, while filtering out allergens in your profile.
+
+<p align="center"><a href="https://github.com/DharmiSapariya/SafeBite"><img src="./assets/safebite.svg" width="420" alt="SafeBite, food label scanner home page" /></a></p>
+
+<a name="project-resourcerx"></a>
+
+### [ResourceRX](https://github.com/DharmiSapariya/ResourceRX)
+
+Hospitals have expensive equipment sitting idle while clinics can’t afford their own, so this is a sharing marketplace between them, built with Jasmine. It has four role-based portals, and the AI assistant runs locally through Ollama for local inference.
+
+<p align="center"><a href="https://github.com/DharmiSapariya/ResourceRX"><img src="./assets/resourcerx.svg" width="420" alt="ResourceRX, equipment catalogue" /></a></p>
+
+<a name="project-neuravapor"></a>
+
+### [NeuraVapor](https://github.com/DharmiSapariya/NeuraVapor)
+
+A capstone prototype that treats data-center waste heat as a resource. Membrane distillation turns that heat into distilled water inside a sealed, recirculating loop. An acoustic sensor drives a noise-adaptive control loop, and the sensor data feeds a live 3D digital twin in the browser. The whole rig costs roughly INR 6,000 to 7,000.
+
+<p align="center"><a href="https://github.com/DharmiSapariya/NeuraVapor"><img src="./assets/neuravapor.svg" width="420" alt="NeuraVapor, working principle" /></a></p>
+
+<a name="project-border-eye"></a>
+
+### [Border Eye](https://github.com/DharmiSapariya/BorderEye)
+
+A coursework prototype on an Arduino Uno. Dual ultrasonic, metal, gas and temperature sensors on a four-wheel chassis feed a small LCD, and alerts go out over Bluetooth.
+
+<p align="center"><a href="https://github.com/DharmiSapariya/BorderEye"><img src="./assets/borderEye.svg" width="420" alt="Border Eye, the assembled prototype" /></a></p>
+
+<a name="project-legal-guard"></a>
+
+### [Legal Guard](https://github.com/DharmiSapariya/Legal_Guard-features)
+
+Backend modules for scheduling and case intake in legal services: meetings, transcripts, grievance intake and public-interest litigation groups.
+
+<p align="center"><a href="https://github.com/DharmiSapariya/Legal_Guard-features"><img src="./assets/legalguard.svg" width="420" alt="Legal Guard, modules, a sketch" /></a></p>
+
+<a name="the-paperwork"></a>
 <img src="./assets/b-cred.svg" width="100%" alt="Credentials" />
 
 Six things I finished in 2026. They’re pinned up in no strict order, with the newest badge in the top left. Every one has a way to check it, and the links are under each write-up below.
@@ -150,7 +204,15 @@ The first of the six. It covers model validation, decision trees and random fore
 
 I also keep my [SQL practice from LeetCode](https://github.com/DharmiSapariya/SQL-LeetCode) in the open.
 
-### Tools
+<a name="tools"></a>
+
+<p align="center"><img src="./assets/b-tools.svg" width="100%" alt="The elements" /></p>
+
+<p align="center"><img src="./assets/elements.svg" width="100%" alt="A periodic table of the tools I use, 45 elements in eight groups: languages, frontend, backend, machine learning and AI, data, cloud and workflow, hardware and editors." /></p>
+
+<details>
+<summary>Read the full tool list</summary>
+
 
 **Languages.** Python, JavaScript, TypeScript, Java, C++, HTML, CSS, SQL.  
 **Frontend.** React, Tailwind CSS, Vite, Figma, Streamlit, Three.js.  
@@ -161,7 +223,9 @@ I also keep my [SQL practice from LeetCode](https://github.com/DharmiSapariya/SQ
 **Hardware.** Raspberry Pi, Arduino.  
 **Editors.** VS Code, PyCharm, IntelliJ IDEA.
 
-<a id="my-repos-as-a-night-sky"></a>
+</details>
+
+<a name="my-repos-as-a-night-sky"></a>
 <img src="./assets/b-sky.svg" width="100%" alt="My repositories as a night sky" />
 
 <picture>
@@ -172,3 +236,6 @@ I also keep my [SQL practice from LeetCode](https://github.com/DharmiSapariya/SQ
 This is drawn by [git-constellation](https://github.com/DharmiSapariya/git-constellation), a tool I wrote in Rust. Repositories become stars, languages form constellations, and dated public commits shape the Milky Way.
 
 [Constellation refresh history](https://github.com/DharmiSapariya/DharmiSapariya/actions/workflows/constellation.yml)
+
+
+[Back to the project map ↑](#project-map)
