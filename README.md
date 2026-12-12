@@ -126,75 +126,13 @@ Backend modules for scheduling and case intake in legal services: meetings, tran
 <a name="the-paperwork"></a>
 <img src="./assets/b-cred.svg" width="100%" alt="Credentials" />
 
-Six things I finished in 2026. They’re pinned up in no strict order, with the newest badge in the top left. Every one has a way to check it, and the links are under each write-up below.
+### Badges
 
-<img src="./assets/pinboard.svg" width="100%" alt="A pinboard of six credentials: Claude Academy Introduction to Model Context Protocol, AWS Solutions Architect Associate, OCI Generative AI Professional, MongoDB AI Agents skill badge, a JPMorgan Chase quantitative research simulation, and Kaggle Intro to Machine Learning." />
+<p align="center"><a href="https://academy.claude.com/verify/9f30af417c71a4dcd4aff5f9f1cefd39"><img src="./assets/credentials/claude-badge.svg" width="50%" alt="Claude Academy MCP badge" /></a><a href="https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification/blob/main/certification/aws-saa-c03-certificate.pdf"><img src="./assets/credentials/aws-badge.svg" width="50%" alt="AWS Solutions Architect badge" /></a><br><a href="./assets/credentials/oracle.png"><img src="./assets/credentials/oracle-badge.svg" width="50%" alt="Oracle Generative AI badge" /></a><a href="https://www.credly.com/badges/9b5d068b-0566-479f-812b-93b06d01041b"><img src="./assets/credentials/mongodb-badge.svg" width="50%" alt="MongoDB AI Agents badge" /></a></p>
 
-And here is the same year in the order it happened.
+### Certificates
 
-<img src="./assets/timeline.svg" width="100%" alt="Timeline: Kaggle in February, the JPMorgan simulation and OCI in July, AWS and MongoDB in November, Claude Academy on December 8." />
-
-### Introduction to Model Context Protocol, Claude Academy
-
-*Issued December 8, 2026.* [Verify this badge](https://academy.claude.com/verify/9f30af417c71a4dcd4aff5f9f1cefd39)
-
-<img src="./assets/badges/claude-academy-mcp-badge.png" height="200" align="right" alt="Claude Academy course completion badge for Introduction to Model Context Protocol, presented to Dharmi Sapariya" />
-
-Model Context Protocol, or MCP, is an open protocol for connecting AI applications to outside tools and data. Instead of writing custom glue every time a model needs a database, a file system or a service, you put an MCP server in front of it and any MCP client can use it.
-
-Claude Academy lists the course as ten lessons and a quiz, about an hour of work. It builds MCP servers and clients in Python and is organized around the protocol’s three primitives: **tools** that a model can call, **resources** it can read, and **prompts** that package reusable instructions.
-
-It connects to the agent work above. The MongoDB platform records every tool call an agent makes. MCP is the layer where tools get exposed to an agent in the first place.
-
-### AWS Certified Solutions Architect, Associate
-
-*Certified November 7, 2026, valid through November 7, 2029. Score 840 out of 1000, with 720 to pass.* [AWS verification](https://aws.amazon.com/verification) · [Study notes and certificate](https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification)
-
-All four exam domains came back rated *Meets Competencies*. The exam, SAA-C03, is about choosing the right AWS design for a stated constraint, and the weighting shows what it cares about:
-
-- **Secure architectures**, 30% of the exam
-- **Resilient architectures**, 26%
-- **High-performing architectures**, 24%
-- **Cost-optimized architectures**, 20%
-
-The repository is my preparation, organized by those four domains: written notes for each, flashcards, practice questions and assessments, a file of takeaways and traps I kept running into, plus cheat sheets, reference architectures and a study plan.
-
-### Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
-
-*Certified July 20, 2026, valid through July 20, 2028.* [Labs, notes and runbooks](https://github.com/DharmiSapariya/Oracle-Cloud-Infrastructure-Generative-AI-Professional-Certification)
-
-The path starts from AI, machine learning and deep learning basics and moves up through large language models, the OCI Generative AI service, retrieval-augmented generation with LangChain and Oracle Database 23ai, and GenAI Agents. I kept the hands-on part in a repository so it can be run without a cloud account:
-
-- **Part one, foundations.** Four labs: logistic regression on Iris, a train/test and standardization pipeline, an MLP on concentric circles, and the OCI Data Science ADS lifecycle.
-- **Part two, generative AI.** LLM fundamentals (decoding, attention, prompting and prompt injection), then OCI GenAI inference, parameters and embeddings, fine-tuning dataset tools, a cluster cost calculator, a custom endpoint, RAG with LangChain on Oracle 23ai, and GenAI Agents with a SQL tool and a runtime client.
-- **Around it.** Runbooks for every console activity, a glossary and cheat sheet, two practice-exam banks of 175 and 140 questions with a shuffling terminal quiz, and more than 60 offline tests that run in GitHub Actions.
-
-### Building AI Agents with MongoDB
-
-*Issued November 2026, a MongoDB skill badge.* [Verified on Credly](https://www.credly.com/badges/9b5d068b-0566-479f-812b-93b06d01041b) · [The platform I built next](https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification)
-
-The badge covers agent workflows, retrieval and execution traces. The platform in the work section is a separate project that applies the same ideas, and it is still a demo on scripted fixtures with live retrieval evaluation pending. I would rather say that here than let the badge suggest more.
-
-### JPMorgan Chase & Co. Quantitative Research Job Simulation
-
-*Completed July 2026 through Forage.* [Exercises and certificate](https://github.com/DharmiSapariya/jpmc_quant_research_certification)
-
-This was a simulation rather than a job. It gave me four small assignments in commodity pricing, credit risk and FICO score bucketing. I didn’t stop at the answers. I audited each one, wrote down where its method was weak, and rebuilt it as a module of a small research codebase: **four modules, 21 registered experiments, 53 generated figures, a 26-page report and an interactive dashboard.**
-
-- **Natural-gas price forecasting.** Forecasting with proper train/test discipline and baselines to beat.
-- **Storage-contract valuation.** Treated as a linear programming problem.
-- **Credit-risk modelling.** Credit-risk modelling and expected loss.
-- **FICO score bucketing.** Solved with dynamic programming.
-
-Every model had to answer one question: how do we know this one is any good? That is why the repository has diagnostics, sensitivity analysis, automated tests and an experiment registry.
-
-### Kaggle: Intro to Machine Learning
-
-*Completed February 2026.* [Course notebooks](https://github.com/DharmiSapariya/Kaggle-Intro-to-Machine-Learning)
-
-The first of the six. It covers model validation, decision trees and random forests. The repository has my concept notes and the practice notebooks, written with pandas, NumPy and scikit-learn.
-
-I also keep my [SQL practice from LeetCode](https://github.com/DharmiSapariya/SQL-LeetCode) in the open.
+<p align="center"><a href="https://github.com/DharmiSapariya/claude-academy-mcp/blob/main/assets/badge.pdf"><img src="./assets/credentials/claude-document.svg" width="50%" alt="Claude Academy MCP completion record" /></a><a href="https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification/blob/main/certification/aws-saa-c03-certificate.pdf"><img src="./assets/credentials/aws-document.svg" width="50%" alt="AWS Solutions Architect certificate" /></a><br><a href="./assets/credentials/oracle.png"><img src="./assets/credentials/oracle-document.svg" width="50%" alt="Oracle Generative AI certificate" /></a><a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification/blob/main/assets/certification/mongodb-ai-agents-certificate.pdf"><img src="./assets/credentials/mongodb-document.svg" width="50%" alt="MongoDB AI Agents certificate" /></a><br><a href="https://github.com/DharmiSapariya/jpmc_quant_research_certification/blob/main/docs/JPMorgan_Chase_certificate.pdf"><img src="./assets/credentials/jpmorgan-document.svg" width="50%" alt="JPMorgan Chase Quantitative Research certificate" /></a><a href="./assets/credentials/kaggle.png"><img src="./assets/credentials/kaggle-document.svg" width="50%" alt="Kaggle Intro to Machine Learning certificate" /></a></p>
 
 <a name="tools"></a>
 
