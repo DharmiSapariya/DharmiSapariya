@@ -8,7 +8,7 @@ I’m applying for internships right now. If something below looks like your kin
 
 <a name="project-map"></a>
 
-<p align="center"><img src="./assets/project-curl.svg" width="385" alt="Animated project spiral with NextSkill at the center" /></p>
+<p align="center"><img src="./assets/project-curl-framed.svg" width="385" alt="Animated project spiral with NextSkill at the center" /></p>
 
 <p align="center"><sub><a href="https://github.com/DharmiSapariya/NextSkill">NextSkill</a> · <a href="https://github.com/DharmiSapariya/WalletWise">WalletWise</a> · <a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification">MongoDB AI Agent Platform</a> · <a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026">Amazon ML Challenge</a> · <a href="https://github.com/DharmiSapariya/Kavach">Kavach</a></sub></p>
 
@@ -73,7 +73,7 @@ Matching business records that describe the same place across noisy datasets. My
 
 **How it works.** Matching is split in two, because retrieval sets the ceiling on recall and the matcher decides precision. Records are normalized, blocked on eight key types, and ranked into their top 17 candidate pairs. Each pair gets 20 name, address and structure features, LightGBM scores the chance of a match, and a threshold of 0.8 decides. On the test set that scored 29,434,096 candidate pairs and found at least one match for 1,558,568 of 1,732,544 first-set entities, which is 90.0%.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026"><img src="./assets/amazon-pipeline.svg" width="100%" alt="Matching records in two stages: normalize, blocking, top 17 candidate pairs, 20 features, LightGBM scoring, and a 0.8 threshold. Stage A finds candidates and sets the recall ceiling. Stage B decides and sets precision. 29,434,096 candidate pairs were scored and 90.0 percent of first-set entities found at least one match." /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026"><img src="./assets/amazon-pipeline-framed.svg" width="100%" alt="Matching records in two stages: normalize, blocking, top 17 candidate pairs, 20 features, LightGBM scoring, and a 0.8 threshold. Stage A finds candidates and sets the recall ceiling. Stage B decides and sets precision. 29,434,096 candidate pairs were scored and 90.0 percent of first-set entities found at least one match." /></a></p>
 
 <a name="project-kavach"></a>
 
@@ -126,7 +126,7 @@ Backend modules for scheduling and case intake in legal services: meetings, tran
 <a name="the-paperwork"></a>
 <img src="./assets/b-cred.svg" width="100%" alt="Credentials" />
 
-<p align="center"><img src="./assets/credential-board.svg" width="540" alt="Four badges above six original course and certification documents" /></p>
+<p align="center"><img src="./assets/credential-board-framed.svg" width="540" alt="Four badges above six original course and certification documents" /></p>
 
 <details>
 <summary>Open certificates and verify badges</summary>
