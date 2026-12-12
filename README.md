@@ -8,9 +8,9 @@ I’m applying for internships right now. If something below looks like your kin
 
 <a name="project-map"></a>
 
-<p align="center"><img src="./assets/spiral.svg" width="100%" alt="A spiral of eleven projects drawn as periodic-table tiles, from NextSkill at the center outward: WalletWise, MongoDB AI, Amazon ML, GroundGate, Kavach, SafeBite, ResourceRX, NeuraVapor, Border Eye and Legal Guard." /></p>
+<p align="center"><img src="./assets/spiral.svg" width="100%" alt="A spiral of ten projects drawn as periodic-table tiles, from NextSkill at the center outward: WalletWise, MongoDB AI, Amazon ML, Kavach, SafeBite, ResourceRX, NeuraVapor, Border Eye and Legal Guard." /></p>
 
-[NextSkill](#project-nextskill) · [WalletWise](#project-walletwise) · [MongoDB AI Agent Platform](#project-mongodb-ai-agent-platform) · [Amazon ML Challenge](#project-amazon-ml-challenge) · [GroundGate](#project-groundgate) · [Kavach](#project-kavach) · [SafeBite](#project-safebite) · [ResourceRX](#project-resourcerx) · [NeuraVapor](#project-neuravapor) · [Border Eye](#project-border-eye) · [Legal Guard](#project-legal-guard)
+[NextSkill](#project-nextskill) · [WalletWise](#project-walletwise) · [MongoDB AI Agent Platform](#project-mongodb-ai-agent-platform) · [Amazon ML Challenge](#project-amazon-ml-challenge) · [Kavach](#project-kavach) · [SafeBite](#project-safebite) · [ResourceRX](#project-resourcerx) · [NeuraVapor](#project-neuravapor) · [Border Eye](#project-border-eye) · [Legal Guard](#project-legal-guard)
 
 <a name="building-now"></a>
 <img src="./assets/b-now.svg" width="100%" alt="Building now" />
@@ -23,9 +23,7 @@ A career intelligence platform, still in development. The idea is simple: job po
 
 **How it works.** An ingestion pipeline pulls postings from Adzuna and RemoteOK. A skill taxonomy and NLP extraction turn each description into structured skills. On top of that sit skill-gap reports, résumé analysis, job matching, salary estimates, and graphs of roles and skills. The stack is React, FastAPI, PostgreSQL and Redis, plus a Streamlit dashboard for poking at the data.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/ns-landing.svg" width="420" alt="NextSkill, landing page, local build" /></a></p>
-
-<sub>The landing page, captured from the React build running on my machine.</sub>
+<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/nextskill-landing.webp" width="100%" alt="NextSkill, landing page, local build" /></a></p>
 
 <details>
 <summary><strong>Walk through the product</strong></summary>
@@ -34,11 +32,11 @@ I ran the React app against its FastAPI backend and a local PostgreSQL database.
 
 **Skill-gap report.** Pick a target role, enter your current skills, run the report. In this example it compares Python against software engineering postings and ranks the missing skills by how often they appear, with example postings for each.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/ns-report.svg" width="420" alt="Skill-gap report, seeded demo data" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/nextskill-report-results.webp" width="100%" alt="Skill-gap report, seeded demo data" /></a></p>
 
 **Jobs browser.** The postings behind the analysis. Filter by role, location or seniority and open a listing to see the details.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/ns-jobs.svg" width="420" alt="Jobs browser, seeded demo data" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/nextskill-jobs.webp" width="100%" alt="Jobs browser, seeded demo data" /></a></p>
 
 </details>
 
@@ -53,7 +51,7 @@ A personal finance app that I’m still building: spending, budgets, savings goa
 
 **How it works.** A seven-page React app talks to an Express API backed by PostgreSQL. The coach is powered by Claude and answers using your own transactions rather than generic advice. The screenshot is the dashboard on a demo account.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/WalletWise"><img src="./assets/walletwise.svg" width="420" alt="WalletWise, dashboard, demo account" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/WalletWise"><img src="./assets/shots/walletwise-dashboard.jpg" width="100%" alt="WalletWise, dashboard, demo account" /></a></p>
 
 <a name="project-mongodb-ai-agent-platform"></a>
 
@@ -63,7 +61,7 @@ Ask a MongoDB question, see which sources the answer came from, then replay exac
 
 **How it works.** A question first goes through a FastAPI layer that checks the request budget and account. The primary agent then retrieves evidence and answers, and every step of the run is saved as an event. Execution Replay steps back through those events, and a separate Mentor agent explains a recorded trace. The screen below is Replay stepping through a saved run of six events. It runs on scripted fixtures, and live retrieval evaluation is still pending.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification"><img src="./assets/mongodb.svg" width="420" alt="MongoDB AI Agents, execution replay, scripted fixtures" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification"><img src="./assets/shots/mongodb-execution-replay.webp" width="100%" alt="MongoDB AI Agents, execution replay, scripted fixtures" /></a></p>
 
 <a name="project-amazon-ml-challenge"></a>
 
@@ -75,21 +73,13 @@ Matching business records that describe the same place across noisy datasets. My
 
 <p align="center"><a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026"><img src="./assets/amazon-pipeline.svg" width="100%" alt="Matching records in two stages: normalize, blocking, top 17 candidate pairs, 20 features, LightGBM scoring, and a 0.8 threshold. Stage A finds candidates and sets the recall ceiling. Stage B decides and sets precision. 29,434,096 candidate pairs were scored and 90.0 percent of first-set entities found at least one match." /></a></p>
 
-<a name="project-groundgate"></a>
-
-### [GroundGate](https://github.com/DharmiSapariya/GroundGate) · Private repository
-
-A hackathon prototype that checks an AI agent’s assumptions against source records before the agent acts. It checks once before the action and again at database write time, and it can replay synthetic scenarios to show what it caught.
-
-<p align="center"><img src="./assets/groundgate.svg" width="420" alt="GroundGate, how it works, a sketch" /></p>
-
 <a name="project-kavach"></a>
 
 ### [Kavach](https://github.com/DharmiSapariya/Kavach)
 
 Free deepfake detection aimed at women in India, in active development. A four-signal pipeline gives an image or video a confidence score from 0 to 100, and the tool then helps with what comes next: a WhatsApp bot for quick verdicts, a draft FIR, and pre-written takedown reports for the platform.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/Kavach"><img src="./assets/kavach.svg" width="420" alt="Kavach, image scanner" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/Kavach"><img src="./assets/shots/kavach.png" width="100%" alt="Kavach, image scanner" /></a></p>
 
 <a name="project-safebite"></a>
 
@@ -97,7 +87,7 @@ Free deepfake detection aimed at women in India, in active development. A four-s
 
 A deep-learning course project, in development. It reads a food label and answers safe, flagged or unclear, and says unclear whenever it can’t read the label well. If something is off-limits, it suggests swaps that match the texture, flavour and mouth-feel of what you wanted, while filtering out allergens in your profile.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/SafeBite"><img src="./assets/safebite.svg" width="420" alt="SafeBite, food label scanner home page" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/SafeBite"><img src="./assets/shots/safebite.webp" width="100%" alt="SafeBite, food label scanner home page" /></a></p>
 
 <a name="project-resourcerx"></a>
 
@@ -105,7 +95,7 @@ A deep-learning course project, in development. It reads a food label and answer
 
 Hospitals have expensive equipment sitting idle while clinics can’t afford their own, so this is a sharing marketplace between them, built with Jasmine. It has four role-based portals, and the AI assistant runs locally through Ollama for local inference.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/ResourceRX"><img src="./assets/resourcerx.svg" width="420" alt="ResourceRX, equipment catalogue" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/ResourceRX"><img src="./assets/shots/resourcerx.webp" width="100%" alt="ResourceRX, equipment catalogue" /></a></p>
 
 <a name="project-neuravapor"></a>
 
@@ -113,7 +103,7 @@ Hospitals have expensive equipment sitting idle while clinics can’t afford the
 
 A capstone prototype that treats data-center waste heat as a resource. Membrane distillation turns that heat into distilled water inside a sealed, recirculating loop. An acoustic sensor drives a noise-adaptive control loop, and the sensor data feeds a live 3D digital twin in the browser. The whole rig costs roughly INR 6,000 to 7,000.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/NeuraVapor"><img src="./assets/neuravapor.svg" width="420" alt="NeuraVapor, working principle" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/NeuraVapor/blob/main/assets/working-principle.svg"><img src="./assets/neuravapor.svg" width="650" alt="NeuraVapor, working principle" /></a></p>
 
 <a name="project-border-eye"></a>
 
@@ -121,7 +111,7 @@ A capstone prototype that treats data-center waste heat as a resource. Membrane 
 
 A coursework prototype on an Arduino Uno. Dual ultrasonic, metal, gas and temperature sensors on a four-wheel chassis feed a small LCD, and alerts go out over Bluetooth.
 
-<p align="center"><a href="https://github.com/DharmiSapariya/BorderEye"><img src="./assets/borderEye.svg" width="420" alt="Border Eye, the assembled prototype" /></a></p>
+<p align="center"><a href="https://github.com/DharmiSapariya/BorderEye/blob/main/assets/border-eye-hardware.jpg"><img src="./assets/borderEye.svg" width="360" alt="Border Eye, the assembled prototype" /></a></p>
 
 <a name="project-legal-guard"></a>
 
@@ -152,7 +142,7 @@ Model Context Protocol, or MCP, is an open protocol for connecting AI applicatio
 
 Claude Academy lists the course as ten lessons and a quiz, about an hour of work. It builds MCP servers and clients in Python and is organized around the protocol’s three primitives: **tools** that a model can call, **resources** it can read, and **prompts** that package reusable instructions.
 
-It connects to the agent work above. The MongoDB platform records every tool call an agent makes, and GroundGate checks a tool call before it runs. MCP is the layer where tools get exposed to an agent in the first place.
+It connects to the agent work above. The MongoDB platform records every tool call an agent makes. MCP is the layer where tools get exposed to an agent in the first place.
 
 ### AWS Certified Solutions Architect, Associate
 
