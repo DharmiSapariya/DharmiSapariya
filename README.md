@@ -8,11 +8,11 @@ I’m applying for internships right now. If something below looks like your kin
 
 <a name="project-map"></a>
 
-<p align="center"><sub>Choose a tile to open its repository.</sub></p>
+<p align="center"><img src="./assets/project-curl.svg" width="385" alt="Animated project spiral with NextSkill at the center" /></p>
 
-<p align="center"><a href="https://github.com/DharmiSapariya/Legal_Guard-features"><img src="./assets/compact-spiral/legal-guard.svg" width="18%" alt="Legal Guard repository" /></a><a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification"><img src="./assets/compact-spiral/mongodb-ai-agent-platform.svg" width="10%" alt="MongoDB AI Agent Platform repository" /></a><a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026"><img src="./assets/compact-spiral/amazon-ml-challenge.svg" width="32%" alt="Amazon ML Challenge repository" /></a><br><a href="https://github.com/DharmiSapariya/BorderEye"><img src="./assets/compact-spiral/border-eye.svg" width="19%" alt="Border Eye repository" /></a><a href="https://github.com/DharmiSapariya/WalletWise"><img src="./assets/compact-spiral/walletwise.svg" width="10%" alt="WalletWise repository" /></a><a href="https://github.com/DharmiSapariya/NextSkill"><img src="./assets/compact-spiral/nextskill.svg" width="8%" alt="NextSkill repository" /></a><a href="https://github.com/DharmiSapariya/Kavach"><img src="./assets/compact-spiral/kavach.svg" width="23%" alt="Kavach repository" /></a><br><a href="https://github.com/DharmiSapariya/NeuraVapor"><img src="./assets/compact-spiral/neuravapor.svg" width="23%" alt="NeuraVapor repository" /></a><a href="https://github.com/DharmiSapariya/ResourceRX"><img src="./assets/compact-spiral/resourcerx.svg" width="9%" alt="ResourceRX repository" /></a><a href="https://github.com/DharmiSapariya/SafeBite"><img src="./assets/compact-spiral/safebite.svg" width="28%" alt="SafeBite repository" /></a></p>
+<p align="center"><sub><a href="https://github.com/DharmiSapariya/NextSkill">NextSkill</a> · <a href="https://github.com/DharmiSapariya/WalletWise">WalletWise</a> · <a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification">MongoDB AI Agent Platform</a> · <a href="https://github.com/DharmiSapariya/Amazom_ML_Challenge_2026">Amazon ML Challenge</a> · <a href="https://github.com/DharmiSapariya/Kavach">Kavach</a></sub></p>
 
-[NextSkill](#project-nextskill) · [WalletWise](#project-walletwise) · [MongoDB AI Agent Platform](#project-mongodb-ai-agent-platform) · [Amazon ML Challenge](#project-amazon-ml-challenge) · [Kavach](#project-kavach) · [SafeBite](#project-safebite) · [ResourceRX](#project-resourcerx) · [NeuraVapor](#project-neuravapor) · [Border Eye](#project-border-eye) · [Legal Guard](#project-legal-guard)
+<p align="center"><sub><a href="https://github.com/DharmiSapariya/SafeBite">SafeBite</a> · <a href="https://github.com/DharmiSapariya/ResourceRX">ResourceRX</a> · <a href="https://github.com/DharmiSapariya/NeuraVapor">NeuraVapor</a> · <a href="https://github.com/DharmiSapariya/BorderEye">Border Eye</a> · <a href="https://github.com/DharmiSapariya/Legal_Guard-features">Legal Guard</a></sub></p>
 
 <a name="building-now"></a>
 <img src="./assets/b-now.svg" width="100%" alt="Building now" />
@@ -126,13 +126,16 @@ Backend modules for scheduling and case intake in legal services: meetings, tran
 <a name="the-paperwork"></a>
 <img src="./assets/b-cred.svg" width="100%" alt="Credentials" />
 
-### Badges
+<p align="center"><img src="./assets/credential-board.svg" width="540" alt="Four badges above six original course and certification documents" /></p>
 
-<p align="center"><a href="https://academy.claude.com/verify/9f30af417c71a4dcd4aff5f9f1cefd39"><img src="./assets/credentials/claude-badge.svg" width="50%" alt="Claude Academy MCP badge" /></a><a href="https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification/blob/main/certification/aws-saa-c03-certificate.pdf"><img src="./assets/credentials/aws-badge.svg" width="50%" alt="AWS Solutions Architect badge" /></a><br><a href="./assets/credentials/oracle.png"><img src="./assets/credentials/oracle-badge.svg" width="50%" alt="Oracle Generative AI badge" /></a><a href="https://www.credly.com/badges/9b5d068b-0566-479f-812b-93b06d01041b"><img src="./assets/credentials/mongodb-badge.svg" width="50%" alt="MongoDB AI Agents badge" /></a></p>
+<details>
+<summary>Open certificates and verify badges</summary>
 
-### Certificates
+**Badges** · [Claude Academy](https://academy.claude.com/verify/9f30af417c71a4dcd4aff5f9f1cefd39) · [AWS](https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification/blob/main/certification/aws-saa-c03-certificate.pdf) · [Oracle](./assets/credentials/oracle.png) · [MongoDB](https://www.credly.com/badges/9b5d068b-0566-479f-812b-93b06d01041b)
 
-<p align="center"><a href="https://github.com/DharmiSapariya/claude-academy-mcp/blob/main/assets/badge.pdf"><img src="./assets/credentials/claude-document.svg" width="50%" alt="Claude Academy MCP completion record" /></a><a href="https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification/blob/main/certification/aws-saa-c03-certificate.pdf"><img src="./assets/credentials/aws-document.svg" width="50%" alt="AWS Solutions Architect certificate" /></a><br><a href="./assets/credentials/oracle.png"><img src="./assets/credentials/oracle-document.svg" width="50%" alt="Oracle Generative AI certificate" /></a><a href="https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification/blob/main/assets/certification/mongodb-ai-agents-certificate.pdf"><img src="./assets/credentials/mongodb-document.svg" width="50%" alt="MongoDB AI Agents certificate" /></a><br><a href="https://github.com/DharmiSapariya/jpmc_quant_research_certification/blob/main/docs/JPMorgan_Chase_certificate.pdf"><img src="./assets/credentials/jpmorgan-document.svg" width="50%" alt="JPMorgan Chase Quantitative Research certificate" /></a><a href="./assets/credentials/kaggle.png"><img src="./assets/credentials/kaggle-document.svg" width="50%" alt="Kaggle Intro to Machine Learning certificate" /></a></p>
+**Certificates** · [Claude Academy](https://github.com/DharmiSapariya/claude-academy-mcp/blob/main/assets/badge.pdf) · [AWS](https://github.com/DharmiSapariya/aws-solutions-architect-associate-certification/blob/main/certification/aws-saa-c03-certificate.pdf) · [Oracle](./assets/credentials/oracle.png) · [MongoDB](https://github.com/DharmiSapariya/AI-Agents-with-MongoDB-Certification/blob/main/assets/certification/mongodb-ai-agents-certificate.pdf) · [JPMorgan Chase](https://github.com/DharmiSapariya/jpmc_quant_research_certification/blob/main/docs/JPMorgan_Chase_certificate.pdf) · [Kaggle](./assets/credentials/kaggle.png)
+
+</details>
 
 <a name="tools"></a>
 
