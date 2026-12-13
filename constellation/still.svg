@@ -264,30 +264,32 @@
 </g>
 </g>
 <g id="milkyway">
-<ellipse cx="-10.07" cy="548.38" rx="159.41" ry="39.19" fill="url(#mw6)" opacity="0.03" transform="rotate(-5.86 -10.07 548.38)"/>
-<ellipse cx="-10.26" cy="546.58" rx="159.41" ry="39.19" fill="url(#mw7)" opacity="0.03" transform="rotate(-5.86 -10.26 546.58)"/>
-<ellipse cx="88.99" cy="522.19" rx="165.69" ry="58.5" fill="url(#mw6)" opacity="0.02" transform="rotate(-9.53 88.99 522.19)"/>
-<ellipse cx="88.69" cy="520.36" rx="165.69" ry="58.5" fill="url(#mw7)" opacity="0.02" transform="rotate(-9.53 88.69 520.36)"/>
-<ellipse cx="197.48" cy="525.82" rx="171.72" ry="72.51" fill="url(#mw6)" opacity="0.04" transform="rotate(-12.36 197.48 525.82)"/>
-<ellipse cx="195.82" cy="518.22" rx="171.72" ry="72.51" fill="url(#mw7)" opacity="0.04" transform="rotate(-12.36 195.82 518.22)"/>
-<ellipse cx="300.42" cy="485.36" rx="177.18" ry="82.8" fill="url(#mw6)" opacity="0.06" transform="rotate(-14.47 300.42 485.36)"/>
-<ellipse cx="301.9" cy="491.1" rx="177.18" ry="82.8" fill="url(#mw7)" opacity="0.06" transform="rotate(-14.47 301.9 491.1)"/>
-<ellipse cx="402.31" cy="432.94" rx="181.88" ry="89.65" fill="url(#mw6)" opacity="0.03" transform="rotate(-15.93 402.31 432.94)"/>
-<ellipse cx="412.22" cy="467.65" rx="181.88" ry="89.65" fill="url(#mw7)" opacity="0.03" transform="rotate(-15.93 412.22 467.65)"/>
-<ellipse cx="523.43" cy="437.46" rx="185.68" ry="93.07" fill="url(#mw6)" opacity="0.03" transform="rotate(-16.83 523.43 437.46)"/>
-<ellipse cx="511.02" cy="396.43" rx="185.68" ry="93.07" fill="url(#mw7)" opacity="0.03" transform="rotate(-16.83 511.02 396.43)"/>
-<ellipse cx="623.18" cy="363.6" rx="188.5" ry="93.07" fill="url(#mw6)" opacity="0.02" transform="rotate(-17.21 623.18 363.6)"/>
-<ellipse cx="630.81" cy="388.24" rx="188.5" ry="93.07" fill="url(#mw7)" opacity="0.02" transform="rotate(-17.21 630.81 388.24)"/>
-<ellipse cx="738.44" cy="335.26" rx="190.3" ry="89.65" fill="url(#mw6)" opacity="0.02" transform="rotate(-17.09 738.44 335.26)"/>
-<ellipse cx="741.03" cy="343.67" rx="190.3" ry="89.65" fill="url(#mw7)" opacity="0.02" transform="rotate(-17.09 741.03 343.67)"/>
-<ellipse cx="863.09" cy="335.58" rx="191.1" ry="82.8" fill="url(#mw6)" opacity="0.05" transform="rotate(-16.5 863.09 335.58)"/>
-<ellipse cx="856.82" cy="314.43" rx="191.1" ry="82.8" fill="url(#mw7)" opacity="0.05" transform="rotate(-16.5 856.82 314.43)"/>
-<ellipse cx="974.92" cy="293.26" rx="190.94" ry="72.51" fill="url(#mw6)" opacity="0.02" transform="rotate(-15.42 974.92 293.26)"/>
-<ellipse cx="968.64" cy="270.48" rx="190.94" ry="72.51" fill="url(#mw7)" opacity="0.02" transform="rotate(-15.42 968.64 270.48)"/>
-<ellipse cx="1084.05" cy="239.76" rx="189.91" ry="58.5" fill="url(#mw6)" opacity="0.02" transform="rotate(-13.84 1084.05 239.76)"/>
-<ellipse cx="1088.92" cy="259.49" rx="189.91" ry="58.5" fill="url(#mw7)" opacity="0.02" transform="rotate(-13.84 1088.92 259.49)"/>
-<ellipse cx="1203.08" cy="229.32" rx="188.17" ry="39.19" fill="url(#mw6)" opacity="0.03" transform="rotate(-11.73 1203.08 229.32)"/>
-<ellipse cx="1202.78" cy="227.86" rx="188.17" ry="39.19" fill="url(#mw7)" opacity="0.03" transform="rotate(-11.73 1202.78 227.86)"/>
+<ellipse cx="-13.92" cy="548.59" rx="146.93" ry="38.26" fill="url(#mw6)" opacity="0.03" transform="rotate(-5.7 -13.92 548.59)"/>
+<ellipse cx="-14.09" cy="546.83" rx="146.93" ry="38.26" fill="url(#mw7)" opacity="0.03" transform="rotate(-5.7 -14.09 546.83)"/>
+<ellipse cx="77.29" cy="524.28" rx="152.29" ry="56.6" fill="url(#mw6)" opacity="0.02" transform="rotate(-9.15 77.29 524.28)"/>
+<ellipse cx="77" cy="522.5" rx="152.29" ry="56.6" fill="url(#mw7)" opacity="0.02" transform="rotate(-9.15 77 522.5)"/>
+<ellipse cx="177.08" cy="529.55" rx="157.48" ry="70.13" fill="url(#mw6)" opacity="0.04" transform="rotate(-11.88 177.08 529.55)"/>
+<ellipse cx="175.53" cy="522.19" rx="157.48" ry="70.13" fill="url(#mw7)" opacity="0.04" transform="rotate(-11.88 175.53 522.19)"/>
+<ellipse cx="271.56" cy="492.55" rx="162.26" ry="80.38" fill="url(#mw6)" opacity="0.06" transform="rotate(-13.97 271.56 492.55)"/>
+<ellipse cx="272.95" cy="498.14" rx="162.26" ry="80.38" fill="url(#mw7)" opacity="0.06" transform="rotate(-13.97 272.95 498.14)"/>
+<ellipse cx="364.85" cy="443.94" rx="166.49" ry="87.66" fill="url(#mw6)" opacity="0.03" transform="rotate(-15.49 364.85 443.94)"/>
+<ellipse cx="374.27" cy="477.96" rx="166.49" ry="87.66" fill="url(#mw7)" opacity="0.03" transform="rotate(-15.49 374.27 477.96)"/>
+<ellipse cx="476.42" cy="451.33" rx="170.03" ry="92.04" fill="url(#mw6)" opacity="0.03" transform="rotate(-16.52 476.42 451.33)"/>
+<ellipse cx="464.37" cy="410.69" rx="170.03" ry="92.04" fill="url(#mw7)" opacity="0.03" transform="rotate(-16.52 464.37 410.69)"/>
+<ellipse cx="567.09" cy="380.81" rx="172.82" ry="93.5" fill="url(#mw6)" opacity="0.02" transform="rotate(-17.08 567.09 380.81)"/>
+<ellipse cx="574.69" cy="405.58" rx="172.82" ry="93.5" fill="url(#mw7)" opacity="0.02" transform="rotate(-17.08 574.69 405.58)"/>
+<ellipse cx="672.86" cy="355.08" rx="174.82" ry="92.04" fill="url(#mw6)" opacity="0.02" transform="rotate(-17.22 672.86 355.08)"/>
+<ellipse cx="675.53" cy="363.71" rx="174.82" ry="92.04" fill="url(#mw7)" opacity="0.02" transform="rotate(-17.22 675.53 363.71)"/>
+<ellipse cx="788.86" cy="359.17" rx="176.03" ry="87.66" fill="url(#mw6)" opacity="0.05" transform="rotate(-16.94 788.86 359.17)"/>
+<ellipse cx="782.06" cy="336.83" rx="176.03" ry="87.66" fill="url(#mw7)" opacity="0.05" transform="rotate(-16.94 782.06 336.83)"/>
+<ellipse cx="891.44" cy="318.21" rx="176.45" ry="80.38" fill="url(#mw6)" opacity="0.02" transform="rotate(-16.25 891.44 318.21)"/>
+<ellipse cx="884.11" cy="293.06" rx="176.45" ry="80.38" fill="url(#mw7)" opacity="0.02" transform="rotate(-16.25 884.11 293.06)"/>
+<ellipse cx="990.02" cy="261.42" rx="176.13" ry="70.13" fill="url(#mw6)" opacity="0.02" transform="rotate(-15.15 990.02 261.42)"/>
+<ellipse cx="996.38" cy="284.93" rx="176.13" ry="70.13" fill="url(#mw7)" opacity="0.02" transform="rotate(-15.15 996.38 284.93)"/>
+<ellipse cx="1101.56" cy="253.63" rx="175.16" ry="56.6" fill="url(#mw6)" opacity="0.03" transform="rotate(-13.62 1101.56 253.63)"/>
+<ellipse cx="1101.05" cy="251.53" rx="175.16" ry="56.6" fill="url(#mw7)" opacity="0.03" transform="rotate(-13.62 1101.05 251.53)"/>
+<ellipse cx="1205.86" cy="220.4" rx="173.62" ry="38.26" fill="url(#mw6)" opacity="0.02" transform="rotate(-11.64 1205.86 220.4)"/>
+<ellipse cx="1206.43" cy="223.18" rx="173.62" ry="38.26" fill="url(#mw7)" opacity="0.02" transform="rotate(-11.64 1206.43 223.18)"/>
 <ellipse cx="50.1" cy="533.88" rx="90" ry="14" fill="url(#mw8)" opacity="0.1" transform="rotate(-8.2 50.1 533.88)"/>
 <ellipse cx="240.71" cy="469.6" rx="90" ry="14" fill="url(#mw8)" opacity="0.1" transform="rotate(-13.51 240.71 469.6)"/>
 <ellipse cx="511.73" cy="458.39" rx="90" ry="14" fill="url(#mw8)" opacity="0.1" transform="rotate(-16.73 511.73 458.39)"/>
@@ -295,123 +297,123 @@
 <ellipse cx="874.71" cy="303.22" rx="90" ry="14" fill="url(#mw8)" opacity="0.1" transform="rotate(-16.35 874.71 303.22)"/>
 <ellipse cx="1072.91" cy="268.01" rx="90" ry="14" fill="url(#mw8)" opacity="0.1" transform="rotate(-14.11 1072.91 268.01)"/>
 <g fill="#bfa8ff" opacity="0.15">
-<circle cx="20.14" cy="546.46" r="0.99"/>
-<circle cx="10.12" cy="554.09" r="0.49"/>
-<circle cx="163.5" cy="499.3" r="0.76"/>
-<circle cx="215.04" cy="510.55" r="0.89"/>
-<circle cx="216.98" cy="517.62" r="0.63"/>
-<circle cx="246.97" cy="478.03" r="0.7"/>
-<circle cx="416.62" cy="465.62" r="0.76"/>
-<circle cx="408.4" cy="425.3" r="0.99"/>
-<circle cx="515.24" cy="442.32" r="0.51"/>
-<circle cx="470.97" cy="447.83" r="0.95"/>
-<circle cx="578.61" cy="435.59" r="0.96"/>
-<circle cx="758.88" cy="353.91" r="0.89"/>
-<circle cx="797.57" cy="362.92" r="0.64"/>
-<circle cx="869.42" cy="325.32" r="0.52"/>
-<circle cx="917.24" cy="321.28" r="0.9"/>
-<circle cx="816.88" cy="297.51" r="0.64"/>
-<circle cx="1025.39" cy="267.42" r="0.98"/>
-<circle cx="953" cy="267.2" r="0.76"/>
-<circle cx="1225.41" cy="210.97" r="0.68"/>
+<circle cx="13.92" cy="546.96" r="0.99"/>
+<circle cx="4.71" cy="554.29" r="0.49"/>
+<circle cx="145.78" cy="503.36" r="0.76"/>
+<circle cx="178.15" cy="490.74" r="0.91"/>
+<circle cx="158.23" cy="525.05" r="0.44"/>
+<circle cx="378.3" cy="476.09" r="0.76"/>
+<circle cx="370.37" cy="436.63" r="0.99"/>
+<circle cx="468.93" cy="455.88" r="0.51"/>
+<circle cx="428.18" cy="460.11" r="0.95"/>
+<circle cx="527.36" cy="451.05" r="0.96"/>
+<circle cx="692.45" cy="374.66" r="0.89"/>
+<circle cx="728.78" cy="385.13" r="0.64"/>
+<circle cx="794.31" cy="348.65" r="0.52"/>
+<circle cx="838.88" cy="346.14" r="0.9"/>
+<circle cx="744.17" cy="318.14" r="0.64"/>
+<circle cx="937.12" cy="291.43" r="0.98"/>
+<circle cx="869.28" cy="289.07" r="0.76"/>
+<circle cx="1119.81" cy="227.67" r="0.68"/>
 </g>
 <g fill="#7fb6ff" opacity="0.15">
-<circle cx="147.42" cy="548.65" r="0.62"/>
-<circle cx="346.09" cy="530.7" r="0.71"/>
-<circle cx="298.22" cy="532.23" r="0.87"/>
-<circle cx="331.94" cy="418.18" r="0.51"/>
-<circle cx="823.81" cy="265.57" r="0.77"/>
+<circle cx="313.82" cy="537.48" r="0.71"/>
+<circle cx="269.75" cy="537.82" r="0.87"/>
+<circle cx="300.12" cy="428.13" r="0.51"/>
+<circle cx="749.18" cy="284.95" r="0.77"/>
 </g>
 <g fill="#bfa8ff" opacity="0.3">
-<circle cx="-37.72" cy="532.72" r="0.93"/>
-<circle cx="59.98" cy="514.78" r="0.73"/>
-<circle cx="228.23" cy="514.38" r="0.43"/>
-<circle cx="322.72" cy="447.01" r="0.43"/>
-<circle cx="312.6" cy="476.81" r="0.78"/>
-<circle cx="281.06" cy="492.35" r="0.95"/>
-<circle cx="268.83" cy="466.75" r="0.61"/>
-<circle cx="274.85" cy="515.16" r="0.96"/>
-<circle cx="324.68" cy="480.25" r="0.96"/>
-<circle cx="441.68" cy="476.97" r="0.85"/>
-<circle cx="360.94" cy="494.42" r="0.62"/>
-<circle cx="361.73" cy="490.37" r="0.86"/>
-<circle cx="513.56" cy="412.39" r="0.97"/>
-<circle cx="690.09" cy="335.19" r="0.61"/>
-<circle cx="722.3" cy="329.7" r="0.98"/>
-<circle cx="728.78" cy="325.33" r="0.86"/>
-<circle cx="798" cy="304.59" r="0.8"/>
-<circle cx="880.26" cy="316.53" r="0.46"/>
-<circle cx="805.86" cy="349.49" r="0.94"/>
-<circle cx="1096.68" cy="234.33" r="0.83"/>
-<circle cx="1242.92" cy="218.17" r="0.96"/>
-<circle cx="1230.54" cy="207.14" r="0.46"/>
+<circle cx="-39.48" cy="533.05" r="0.93"/>
+<circle cx="50.56" cy="516.72" r="0.73"/>
+<circle cx="184.13" cy="484.44" r="0.57"/>
+<circle cx="205.31" cy="519.1" r="0.43"/>
+<circle cx="291.84" cy="455.89" r="0.43"/>
+<circle cx="282.72" cy="484.54" r="0.78"/>
+<circle cx="253.8" cy="498.9" r="0.95"/>
+<circle cx="242.46" cy="473.9" r="0.61"/>
+<circle cx="248.18" cy="520.81" r="0.96"/>
+<circle cx="293.84" cy="488.14" r="0.96"/>
+<circle cx="401.49" cy="487.78" r="0.85"/>
+<circle cx="327.28" cy="502.7" r="0.62"/>
+<circle cx="327.98" cy="498.79" r="0.86"/>
+<circle cx="466.94" cy="426.45" r="0.97"/>
+<circle cx="628.12" cy="353.85" r="0.61"/>
+<circle cx="657.73" cy="349.04" r="0.98"/>
+<circle cx="663.59" cy="344.75" r="0.86"/>
+<circle cx="726.94" cy="325.06" r="0.8"/>
+<circle cx="804.03" cy="339.77" r="0.46"/>
+<circle cx="1001.38" cy="255.28" r="0.83"/>
+<circle cx="1137.91" cy="240.38" r="0.96"/>
+<circle cx="1123.92" cy="221.58" r="0.46"/>
 </g>
 <g fill="#7fb6ff" opacity="0.3">
-<circle cx="275.07" cy="438.13" r="0.71"/>
-<circle cx="848.31" cy="267.6" r="0.5"/>
+<circle cx="248.06" cy="446.35" r="0.71"/>
+<circle cx="771.95" cy="287.45" r="0.5"/>
 </g>
 <g fill="#bfa8ff" opacity="0.5">
-<circle cx="-7.31" cy="534.19" r="0.98"/>
-<circle cx="102.92" cy="549.75" r="0.5"/>
-<circle cx="68.31" cy="514.34" r="0.88"/>
-<circle cx="74.59" cy="522.54" r="0.59"/>
-<circle cx="44.23" cy="554.22" r="0.82"/>
-<circle cx="164.16" cy="488.58" r="0.99"/>
-<circle cx="201.35" cy="513.21" r="0.87"/>
-<circle cx="268.42" cy="478.24" r="0.5"/>
-<circle cx="343.01" cy="461.14" r="0.5"/>
-<circle cx="290.11" cy="481.1" r="0.66"/>
-<circle cx="330.23" cy="469.81" r="0.79"/>
-<circle cx="266.57" cy="453.13" r="0.61"/>
-<circle cx="269.87" cy="511.2" r="0.66"/>
-<circle cx="269.82" cy="490.87" r="0.8"/>
-<circle cx="447.87" cy="402.74" r="0.88"/>
-<circle cx="461.36" cy="459.29" r="0.97"/>
-<circle cx="512.88" cy="458.67" r="0.9"/>
-<circle cx="524.77" cy="453.84" r="0.95"/>
-<circle cx="643.14" cy="402.63" r="0.45"/>
-<circle cx="688.02" cy="396.77" r="0.76"/>
-<circle cx="605.48" cy="433.54" r="0.46"/>
-<circle cx="641.25" cy="409.65" r="0.63"/>
-<circle cx="880.87" cy="287.26" r="0.66"/>
-<circle cx="1029.88" cy="275.16" r="0.53"/>
-<circle cx="932.91" cy="297.97" r="0.98"/>
-<circle cx="1110.32" cy="260.34" r="0.65"/>
-<circle cx="1066.55" cy="251" r="0.78"/>
-<circle cx="1136.61" cy="232.37" r="0.77"/>
-<circle cx="1099.77" cy="230.54" r="0.97"/>
-<circle cx="1215.4" cy="221.48" r="0.76"/>
+<circle cx="-11.42" cy="534.78" r="0.98"/>
+<circle cx="90.14" cy="551.11" r="0.5"/>
+<circle cx="58.24" cy="516.4" r="0.88"/>
+<circle cx="64.03" cy="524.42" r="0.59"/>
+<circle cx="36.13" cy="554.72" r="0.82"/>
+<circle cx="146.36" cy="493.03" r="0.99"/>
+<circle cx="242.13" cy="485" r="0.5"/>
+<circle cx="310.57" cy="470.02" r="0.5"/>
+<circle cx="262.07" cy="488.21" r="0.66"/>
+<circle cx="298.88" cy="478.15" r="0.79"/>
+<circle cx="240.33" cy="460.69" r="0.61"/>
+<circle cx="243.59" cy="516.88" r="0.66"/>
+<circle cx="243.46" cy="497.24" r="0.8"/>
+<circle cx="406.39" cy="415.47" r="0.88"/>
+<circle cx="419.45" cy="471.06" r="0.97"/>
+<circle cx="466.98" cy="471.85" r="0.9"/>
+<circle cx="477.88" cy="467.45" r="0.95"/>
+<circle cx="586.43" cy="420.27" r="0.45"/>
+<circle cx="627.91" cy="415.8" r="0.76"/>
+<circle cx="552.2" cy="449.84" r="0.46"/>
+<circle cx="584.83" cy="427.22" r="0.63"/>
+<circle cx="803.16" cy="308.87" r="0.66"/>
+<circle cx="941.92" cy="300.33" r="0.53"/>
+<circle cx="1016.76" cy="287.09" r="0.65"/>
+<circle cx="974.54" cy="274.07" r="0.78"/>
+<circle cx="1038.8" cy="254.08" r="0.77"/>
+<circle cx="1003.91" cy="250.8" r="0.97"/>
+<circle cx="1112.12" cy="243.21" r="0.76"/>
+<circle cx="1201.14" cy="226.99" r="0.65"/>
 </g>
 <g fill="#7fb6ff" opacity="0.5">
-<circle cx="299.24" cy="440.71" r="0.9"/>
-<circle cx="578.11" cy="347.13" r="0.74"/>
-<circle cx="1007.64" cy="235.24" r="0.63"/>
-<circle cx="941.02" cy="255.54" r="0.46"/>
+<circle cx="270.25" cy="449.32" r="0.9"/>
+<circle cx="525.2" cy="363.42" r="0.74"/>
+<circle cx="918.11" cy="254.72" r="0.63"/>
+<circle cx="857.4" cy="276.13" r="0.46"/>
 </g>
 <g fill="#bfa8ff" opacity="0.7">
-<circle cx="3.33" cy="542.88" r="0.79"/>
-<circle cx="5.1" cy="544.63" r="0.74"/>
-<circle cx="10.65" cy="519.41" r="1"/>
-<circle cx="-37.86" cy="538.94" r="0.63"/>
-<circle cx="341.41" cy="463.16" r="0.88"/>
-<circle cx="306.96" cy="490.77" r="0.9"/>
-<circle cx="290.84" cy="501.56" r="0.44"/>
-<circle cx="393.52" cy="496.44" r="0.75"/>
-<circle cx="475.75" cy="430.11" r="0.58"/>
-<circle cx="560.63" cy="442.43" r="0.77"/>
-<circle cx="715.3" cy="393.08" r="0.62"/>
-<circle cx="810.15" cy="339.95" r="0.63"/>
-<circle cx="809.65" cy="358.65" r="0.74"/>
-<circle cx="907.93" cy="299.41" r="0.45"/>
-<circle cx="842.67" cy="359.8" r="0.79"/>
-<circle cx="903.99" cy="298.54" r="0.41"/>
-<circle cx="1219" cy="206.89" r="0.65"/>
-<circle cx="1237.82" cy="218.61" r="0.65"/>
-<circle cx="1146.83" cy="242.36" r="0.87"/>
+<circle cx="-1.58" cy="543.34" r="0.79"/>
+<circle cx="0.06" cy="545.05" r="0.74"/>
+<circle cx="5.11" cy="520.58" r="1"/>
+<circle cx="-39.58" cy="539.16" r="0.63"/>
+<circle cx="155.48" cy="521.82" r="0.83"/>
+<circle cx="309.11" cy="471.94" r="0.88"/>
+<circle cx="277.6" cy="497.93" r="0.9"/>
+<circle cx="262.84" cy="508.01" r="0.44"/>
+<circle cx="357.29" cy="505.47" r="0.75"/>
+<circle cx="432.36" cy="442.89" r="0.58"/>
+<circle cx="510.85" cy="457.27" r="0.77"/>
+<circle cx="653.14" cy="412.97" r="0.62"/>
+<circle cx="739.64" cy="361.92" r="0.63"/>
+<circle cx="739.89" cy="381.17" r="0.74"/>
+<circle cx="770.79" cy="383.6" r="0.79"/>
+<circle cx="802.27" cy="359.7" r="0.93"/>
+<circle cx="1113.05" cy="221.3" r="0.65"/>
+<circle cx="1133.08" cy="240.58" r="0.65"/>
+<circle cx="1049.59" cy="267.13" r="0.87"/>
+<circle cx="1237.49" cy="219.5" r="0.83"/>
+<circle cx="1200.67" cy="222.78" r="0.54"/>
+<circle cx="1249.2" cy="229.27" r="0.58"/>
 </g>
 <g fill="#7fb6ff" opacity="0.7">
-<circle cx="-34.74" cy="561.23" r="0.61"/>
-<circle cx="217.97" cy="536.16" r="0.79"/>
+<circle cx="-36.63" cy="561.07" r="0.61"/>
+<circle cx="1165.57" cy="211.81" r="0.66"/>
 </g>
 </g>
 <g id="lines">
@@ -427,7 +429,7 @@
 <g id="star-4"><circle cx="1142.67" cy="468.13" r="15.64" fill="url(#halo-o22)"/><circle cx="1142.67" cy="468.13" r="8.28" fill="url(#halo-i23)"/><path d="M 0 -9.66 Q 0.92 -0.92 9.66 0 Q 0.92 0.92 0 9.66 Q -0.92 0.92 -9.66 0 Q -0.92 -0.92 0 -9.66 Z" fill="url(#body24)" transform="translate(1142.67 468.13) rotate(-8.02)"/><circle cx="1142.67" cy="468.13" r="1.75" fill="#ffffff" opacity="0.95"/></g>
 <g id="star-5"><circle cx="415.96" cy="222.14" r="15.64" fill="url(#halo-o10)"/><circle cx="415.96" cy="222.14" r="8.28" fill="url(#halo-i11)"/><path d="M 0 -9.66 Q 0.92 -0.92 9.66 0 Q 0.92 0.92 0 9.66 Q -0.92 0.92 -9.66 0 Q -0.92 -0.92 0 -9.66 Z" fill="url(#body12)" transform="translate(415.96 222.14) rotate(-1.83)"/><circle cx="415.96" cy="222.14" r="1.75" fill="#ffffff" opacity="0.95"/><circle cx="415.96" cy="222.14" r="13.8" fill="none" stroke="#ffe08a" stroke-width="0.8" stroke-opacity="0.55"/></g>
 <g id="star-6"><circle cx="734.02" cy="422.14" r="15.64" fill="url(#halo-o19)"/><circle cx="734.02" cy="422.14" r="8.28" fill="url(#halo-i20)"/><path d="M 0 -9.66 Q 0.92 -0.92 9.66 0 Q 0.92 0.92 0 9.66 Q -0.92 0.92 -9.66 0 Q -0.92 -0.92 0 -9.66 Z" fill="url(#body21)" transform="translate(734.02 422.14) rotate(-1.67)"/><circle cx="734.02" cy="422.14" r="1.75" fill="#ffffff" opacity="0.95"/></g>
-<g id="star-7"><circle cx="717.01" cy="362.13" r="15.64" fill="url(#halo-o19)"/><circle cx="717.01" cy="362.13" r="8.28" fill="url(#halo-i20)"/><path d="M 0 -9.66 Q 0.92 -0.92 9.66 0 Q 0.92 0.92 0 9.66 Q -0.92 0.92 -9.66 0 Q -0.92 -0.92 0 -9.66 Z" fill="url(#body21)" transform="translate(717.01 362.13) rotate(-0.51)"/><circle cx="717.01" cy="362.13" r="1.75" fill="#ffffff" opacity="0.95"/><circle cx="717.01" cy="362.13" r="11.5" fill="none" stroke="#8ec5ff" stroke-width="0.7" stroke-opacity="0.35" stroke-dasharray="1.2 2.4"/></g>
+<g id="star-7"><circle cx="717.01" cy="362.13" r="15.64" fill="url(#halo-o19)"/><circle cx="717.01" cy="362.13" r="8.28" fill="url(#halo-i20)"/><path d="M 0 -9.66 Q 0.92 -0.92 9.66 0 Q 0.92 0.92 0 9.66 Q -0.92 0.92 -9.66 0 Q -0.92 -0.92 0 -9.66 Z" fill="url(#body21)" transform="translate(717.01 362.13) rotate(-0.51)"/><circle cx="717.01" cy="362.13" r="1.75" fill="#ffffff" opacity="0.95"/></g>
 <g id="star-8"><circle cx="89.35" cy="496.5" r="15.64" fill="url(#halo-o16)"/><circle cx="89.35" cy="496.5" r="8.28" fill="url(#halo-i17)"/><path d="M 0 -9.66 Q 0.92 -0.92 9.66 0 Q 0.92 0.92 0 9.66 Q -0.92 0.92 -9.66 0 Q -0.92 -0.92 0 -9.66 Z" fill="url(#body18)" transform="translate(89.35 496.5) rotate(8.51)"/><circle cx="89.35" cy="496.5" r="1.75" fill="#ffffff" opacity="0.95"/></g>
 <g id="star-9"><circle cx="213.84" cy="486.7" r="15.64" fill="url(#halo-o25)"/><circle cx="213.84" cy="486.7" r="8.28" fill="url(#halo-i26)"/><g opacity="0.55"><path d="M 0 -9.66 Q 0.92 -0.92 9.66 0 Q 0.92 0.92 0 9.66 Q -0.92 0.92 -9.66 0 Q -0.92 -0.92 0 -9.66 Z" fill="url(#body27)" transform="translate(213.84 486.7) rotate(6.4)"/><circle cx="213.84" cy="486.7" r="1.75" fill="#ffffff" opacity="0.95"/></g></g>
 <g id="star-10"><circle cx="433.18" cy="521.13" r="10.88" fill="url(#halo-o22)"/><circle cx="433.18" cy="521.13" r="5.76" fill="url(#halo-i23)"/><circle cx="433.18" cy="521.13" r="3.2" fill="url(#body24)"/><circle cx="433.18" cy="521.13" r="1.22" fill="#ffffff" opacity="0.95"/></g>
@@ -458,7 +460,7 @@
 <g id="hud">
 <path d="M 0 -8.4 Q 0.8 -0.8 8.4 0 Q 0.8 0.8 0 8.4 Q -0.8 0.8 -8.4 0 Q -0.8 -0.8 0 -8.4 Z" fill="#ffe08a" transform="translate(54 44)"/>
 <g fill="#0d1229" fill-opacity="0.55" stroke="#0d1229" stroke-width="3" stroke-opacity="0.55" stroke-linejoin="round" aria-hidden="true" data-font-size="15" aria-label="@DharmiSapariya&#39;s sky"><title>@DharmiSapariya&#39;s sky</title><svg x="76" y="35" width="15" height="15" viewBox="0 -2048 2048 2048" overflow="visible"><g transform="scale(1 -1)"><use href="#gc-g2-1452" x="0" y="0"/><use href="#gc-g2-84" x="2046" y="0"/><use href="#gc-g2-670" x="3525" y="0"/><use href="#gc-g2-507" x="4779" y="0"/><use href="#gc-g2-852" x="5955" y="0"/><use href="#gc-g2-766" x="6788" y="0"/><use href="#gc-g2-689" x="8632" y="0"/><use href="#gc-g2-397" x="9168" y="0"/><use href="#gc-g2-507" x="10500" y="0"/><use href="#gc-g2-843" x="11676" y="0"/><use href="#gc-g2-507" x="12974" y="0"/><use href="#gc-g2-852" x="14150" y="0"/><use href="#gc-g2-689" x="14976" y="0"/><use href="#gc-g2-998" x="15512" y="0"/><use href="#gc-g2-507" x="16700" y="0"/><use href="#gc-g2-1484" x="17847" y="0"/><use href="#gc-g2-871" x="18503" y="0"/><use href="#gc-g2-1422" x="19628" y="0"/><use href="#gc-g2-871" x="20178" y="0"/><use href="#gc-g2-727" x="21303" y="0"/><use href="#gc-g2-998" x="22479" y="0"/></g></svg></g><g fill="#e6e9ff" opacity="1" data-font-size="15" aria-label="@DharmiSapariya&#39;s sky"><title>@DharmiSapariya&#39;s sky</title><svg x="76" y="35" width="15" height="15" viewBox="0 -2048 2048 2048" overflow="visible"><g transform="scale(1 -1)"><use href="#gc-g2-1452" x="0" y="0"/><use href="#gc-g2-84" x="2046" y="0"/><use href="#gc-g2-670" x="3525" y="0"/><use href="#gc-g2-507" x="4779" y="0"/><use href="#gc-g2-852" x="5955" y="0"/><use href="#gc-g2-766" x="6788" y="0"/><use href="#gc-g2-689" x="8632" y="0"/><use href="#gc-g2-397" x="9168" y="0"/><use href="#gc-g2-507" x="10500" y="0"/><use href="#gc-g2-843" x="11676" y="0"/><use href="#gc-g2-507" x="12974" y="0"/><use href="#gc-g2-852" x="14150" y="0"/><use href="#gc-g2-689" x="14976" y="0"/><use href="#gc-g2-998" x="15512" y="0"/><use href="#gc-g2-507" x="16700" y="0"/><use href="#gc-g2-1484" x="17847" y="0"/><use href="#gc-g2-871" x="18503" y="0"/><use href="#gc-g2-1422" x="19628" y="0"/><use href="#gc-g2-871" x="20178" y="0"/><use href="#gc-g2-727" x="21303" y="0"/><use href="#gc-g2-998" x="22479" y="0"/></g></svg></g>
-<g font-feature-settings="&#39;tnum&#39; 1" fill="#aab2e0" opacity="0.85" data-font-size="11" aria-label="20 stars  ·  3 constellations  ·  2-day streak"><title>20 stars  ·  3 constellations  ·  2-day streak</title><svg x="40" y="57" width="11" height="11" viewBox="0 -2048 2048 2048" overflow="visible"><g transform="scale(1 -1)"><use href="#gc-g1-1361" x="0" y="0"/><use href="#gc-g1-1359" x="1327" y="0"/><use href="#gc-g1-1422" x="2654" y="0"/><use href="#gc-g1-871" x="3204" y="0"/><use href="#gc-g1-889" x="4307" y="0"/><use href="#gc-g1-507" x="5014" y="0"/><use href="#gc-g1-852" x="6177" y="0"/><use href="#gc-g1-871" x="6969" y="0"/><use href="#gc-g1-1422" x="8072" y="0"/><use href="#gc-g1-1422" x="8622" y="0"/><use href="#gc-g1-1509" x="9172" y="0"/><use href="#gc-g1-1422" x="9793" y="0"/><use href="#gc-g1-1422" x="10343" y="0"/><use href="#gc-g1-1362" x="10893" y="0"/><use href="#gc-g1-1422" x="12220" y="0"/><use href="#gc-g1-586" x="12770" y="0"/><use href="#gc-g1-790" x="13952" y="0"/><use href="#gc-g1-773" x="15189" y="0"/><use href="#gc-g1-871" x="16421" y="0"/><use href="#gc-g1-889" x="17524" y="0"/><use href="#gc-g1-614" x="18201" y="0"/><use href="#gc-g1-736" x="19404" y="0"/><use href="#gc-g1-736" x="19920" y="0"/><use href="#gc-g1-507" x="20436" y="0"/><use href="#gc-g1-889" x="21599" y="0"/><use href="#gc-g1-689" x="22296" y="0"/><use href="#gc-g1-790" x="22812" y="0"/><use href="#gc-g1-773" x="24049" y="0"/><use href="#gc-g1-871" x="25281" y="0"/><use href="#gc-g1-1422" x="26384" y="0"/><use href="#gc-g1-1422" x="26934" y="0"/><use href="#gc-g1-1509" x="27484" y="0"/><use href="#gc-g1-1422" x="28105" y="0"/><use href="#gc-g1-1422" x="28655" y="0"/><use href="#gc-g1-1361" x="29205" y="0"/><use href="#gc-g1-1392" x="30532" y="0"/><use href="#gc-g1-597" x="31859" y="0"/><use href="#gc-g1-507" x="33125" y="0"/><use href="#gc-g1-998" x="34256" y="0"/><use href="#gc-g1-1422" x="35434" y="0"/><use href="#gc-g1-871" x="35984" y="0"/><use href="#gc-g1-889" x="37087" y="0"/><use href="#gc-g1-852" x="37784" y="0"/><use href="#gc-g1-614" x="38537" y="0"/><use href="#gc-g1-507" x="39760" y="0"/><use href="#gc-g1-727" x="40923" y="0"/></g></svg></g>
+<g font-feature-settings="&#39;tnum&#39; 1" fill="#aab2e0" opacity="0.85" data-font-size="11" aria-label="20 stars  ·  3 constellations  ·  3-day streak"><title>20 stars  ·  3 constellations  ·  3-day streak</title><svg x="40" y="57" width="11" height="11" viewBox="0 -2048 2048 2048" overflow="visible"><g transform="scale(1 -1)"><use href="#gc-g1-1361" x="0" y="0"/><use href="#gc-g1-1359" x="1327" y="0"/><use href="#gc-g1-1422" x="2654" y="0"/><use href="#gc-g1-871" x="3204" y="0"/><use href="#gc-g1-889" x="4307" y="0"/><use href="#gc-g1-507" x="5014" y="0"/><use href="#gc-g1-852" x="6177" y="0"/><use href="#gc-g1-871" x="6969" y="0"/><use href="#gc-g1-1422" x="8072" y="0"/><use href="#gc-g1-1422" x="8622" y="0"/><use href="#gc-g1-1509" x="9172" y="0"/><use href="#gc-g1-1422" x="9793" y="0"/><use href="#gc-g1-1422" x="10343" y="0"/><use href="#gc-g1-1362" x="10893" y="0"/><use href="#gc-g1-1422" x="12220" y="0"/><use href="#gc-g1-586" x="12770" y="0"/><use href="#gc-g1-790" x="13952" y="0"/><use href="#gc-g1-773" x="15189" y="0"/><use href="#gc-g1-871" x="16421" y="0"/><use href="#gc-g1-889" x="17524" y="0"/><use href="#gc-g1-614" x="18201" y="0"/><use href="#gc-g1-736" x="19404" y="0"/><use href="#gc-g1-736" x="19920" y="0"/><use href="#gc-g1-507" x="20436" y="0"/><use href="#gc-g1-889" x="21599" y="0"/><use href="#gc-g1-689" x="22296" y="0"/><use href="#gc-g1-790" x="22812" y="0"/><use href="#gc-g1-773" x="24049" y="0"/><use href="#gc-g1-871" x="25281" y="0"/><use href="#gc-g1-1422" x="26384" y="0"/><use href="#gc-g1-1422" x="26934" y="0"/><use href="#gc-g1-1509" x="27484" y="0"/><use href="#gc-g1-1422" x="28105" y="0"/><use href="#gc-g1-1422" x="28655" y="0"/><use href="#gc-g1-1362" x="29205" y="0"/><use href="#gc-g1-1392" x="30532" y="0"/><use href="#gc-g1-597" x="31859" y="0"/><use href="#gc-g1-507" x="33125" y="0"/><use href="#gc-g1-998" x="34256" y="0"/><use href="#gc-g1-1422" x="35434" y="0"/><use href="#gc-g1-871" x="35984" y="0"/><use href="#gc-g1-889" x="37087" y="0"/><use href="#gc-g1-852" x="37784" y="0"/><use href="#gc-g1-614" x="38537" y="0"/><use href="#gc-g1-507" x="39760" y="0"/><use href="#gc-g1-727" x="40923" y="0"/></g></svg></g>
 <g id="moon-character"><title>Moon: crescent, happy</title><circle cx="1090" cy="112" r="88.4" fill="url(#moon-halo34)"/><circle cx="1090" cy="112" r="34" fill="#f4f1ff" opacity="0.1"/><path d="M 1090 78 A 34 34 0 0 0 1090 146 A 20.4 34 0 0 1 1090 78 Z" fill="#f4f1ff"/><path d="M 1077.42 112 Q 1081.84 106.22 1086.26 112" fill="none" stroke="#e6e9ff" stroke-width="1.87" stroke-opacity="0.65" stroke-linecap="round"/><path d="M 1093.74 112 Q 1098.16 106.22 1102.58 112" fill="none" stroke="#e6e9ff" stroke-width="1.87" stroke-opacity="0.65" stroke-linecap="round"/><path d="M 1083.2 121.18 Q 1090 126.28 1096.8 121.18" fill="none" stroke="#e6e9ff" stroke-width="1.87" stroke-opacity="0.65" stroke-linecap="round"/><ellipse cx="1075.72" cy="118.8" rx="4.76" ry="2.89" fill="#ff9bb5" opacity="0.5"/><ellipse cx="1104.28" cy="118.8" rx="4.76" ry="2.89" fill="#ff9bb5" opacity="0.5"/></g>
 </g>
 </svg>
