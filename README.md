@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Dharmi Sapariya. I build software across the whole stack and read about markets for fun. Looking for internships." />
+<picture><source media="(max-width: 700px)" srcset="./assets/profile-intro-mobile.svg"><img src="./assets/profile-intro.svg" width="100%" alt="Dharmi Sapariya. I build full-stack applications and machine learning tools. Looking for internships." /></picture>
 
 [LinkedIn](https://www.linkedin.com/in/dharmi-sapariya-b98754390/) · [Project map](#project-map) · [Building now](#building-now) · [Things I’ve made](#things-ive-made) · [Credentials](#the-paperwork) · [Tools](#tools) · [Night sky](#my-repos-as-a-night-sky)
 
